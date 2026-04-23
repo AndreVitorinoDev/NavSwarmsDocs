@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -103,22 +103,49 @@ $(function(){initNavTree('struct_f_nav_task_data.html','','struct_f_nav_task_dat
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ac1c038e6e5301a527635a3d4488253ca" id="r_ac1c038e6e5301a527635a3d4488253ca"><td class="memItemLeft" align="right" valign="top"><a id="ac1c038e6e5301a527635a3d4488253ca" name="ac1c038e6e5301a527635a3d4488253ca"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>FNavTaskData</b> (const int32 <a class="el" href="#a382f39cb8271b4b8c65eed28e8865bc7">OwnerID</a>, <a class="el" href="class_f_nav_swarms_runnable.html">FNavSwarmsRunnable</a> *<a class="el" href="#a3546806ef83b2afbafeefcb0298797bf">Runnable</a>, const TArray&lt; FVector &gt; &amp;<a class="el" href="#a1a82c32afcbd5f7092d1d7edc405f28b">PathPoints</a>)</td></tr>
-<tr class="memitem:a8755fabf39206bac79d82809fe0e0532" id="r_a8755fabf39206bac79d82809fe0e0532"><td class="memItemLeft" align="right" valign="top"><a id="a8755fabf39206bac79d82809fe0e0532" name="a8755fabf39206bac79d82809fe0e0532"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>FNavTaskData</b> (const int32 <a class="el" href="#a382f39cb8271b4b8c65eed28e8865bc7">OwnerID</a>, <a class="el" href="class_f_nav_swarms_runnable.html">FNavSwarmsRunnable</a> *<a class="el" href="#a3546806ef83b2afbafeefcb0298797bf">Runnable</a>)</td></tr>
+<tr class="memitem:a584ef1c2ff4b00230ff350f6d8f1bffa" id="r_a584ef1c2ff4b00230ff350f6d8f1bffa"><td class="memItemLeft" align="right" valign="top"><a id="a584ef1c2ff4b00230ff350f6d8f1bffa" name="a584ef1c2ff4b00230ff350f6d8f1bffa"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FNavTaskData</b> (const <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a> &amp;Other)</td></tr>
+<tr class="memitem:a02d38d874ce2d658969fa3017b96bfa7" id="r_a02d38d874ce2d658969fa3017b96bfa7"><td class="memItemLeft" align="right" valign="top"><a id="a02d38d874ce2d658969fa3017b96bfa7" name="a02d38d874ce2d658969fa3017b96bfa7"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>SetRunnable</b> (<a class="el" href="class_f_nav_swarms_runnable.html">FNavSwarmsRunnable</a> *InRunnable)</td></tr>
+<tr class="memitem:adb67e427795cdf5a71bd5f6b6dccb749" id="r_adb67e427795cdf5a71bd5f6b6dccb749"><td class="memItemLeft" align="right" valign="top">FORCEINLINE TArray&lt; FVector &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb67e427795cdf5a71bd5f6b6dccb749">GetPathPoints</a> ()</td></tr>
+<tr class="memitem:af9f703561208d138953033a59b6e7118" id="r_af9f703561208d138953033a59b6e7118"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af9f703561208d138953033a59b6e7118">WriteResult</a> (const TArray&lt; FVector &gt; &amp;Path)</td></tr>
+<tr class="memitem:a0021a994287f48ee8453aff6396fa689" id="r_a0021a994287f48ee8453aff6396fa689"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0021a994287f48ee8453aff6396fa689">AttemptSwap</a> ()</td></tr>
 <tr class="memitem:abd7dc3032a6db2de4dae98b128e930b2" id="r_abd7dc3032a6db2de4dae98b128e930b2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd7dc3032a6db2de4dae98b128e930b2">CleanUp</a> ()</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
-Public Attributes</h2></td></tr>
-<tr class="memitem:a382f39cb8271b4b8c65eed28e8865bc7" id="r_a382f39cb8271b4b8c65eed28e8865bc7"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a382f39cb8271b4b8c65eed28e8865bc7">OwnerID</a></td></tr>
-<tr class="memitem:a3546806ef83b2afbafeefcb0298797bf" id="r_a3546806ef83b2afbafeefcb0298797bf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_f_nav_swarms_runnable.html">FNavSwarmsRunnable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3546806ef83b2afbafeefcb0298797bf">Runnable</a></td></tr>
-<tr class="memitem:a1a82c32afcbd5f7092d1d7edc405f28b" id="r_a1a82c32afcbd5f7092d1d7edc405f28b"><td class="memItemLeft" align="right" valign="top">TArray&lt; FVector &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a82c32afcbd5f7092d1d7edc405f28b">PathPoints</a></td></tr>
+<tr class="memitem:ad63f5dd8cd803e14980d67dbc8e78cd6" id="r_ad63f5dd8cd803e14980d67dbc8e78cd6"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad63f5dd8cd803e14980d67dbc8e78cd6">UpdateParameters</a> (const FVector &amp;NewStart, const FVector &amp;NewEnd) const</td></tr>
+<tr class="memitem:a057fa371fc88078f229e24438fff52f1" id="r_a057fa371fc88078f229e24438fff52f1"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a057fa371fc88078f229e24438fff52f1">StopThread</a> () const</td></tr>
+<tr class="memitem:a013a2821bcdf627307cf2309e230c1f9" id="r_a013a2821bcdf627307cf2309e230c1f9"><td class="memItemLeft" align="right" valign="top"><a id="a013a2821bcdf627307cf2309e230c1f9" name="a013a2821bcdf627307cf2309e230c1f9"></a>
+FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasThread</b> () const</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Stores the thread and the path of a singular ID. </p>
-<p>In order to easily acess the most important information about each ID this class stored them for easy acess. </p>
+<p>In order to easily access the most important information about each ID this class stored them for easy acess. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a0021a994287f48ee8453aff6396fa689" name="a0021a994287f48ee8453aff6396fa689"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0021a994287f48ee8453aff6396fa689">&#9670;&#160;</a></span>AttemptSwap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FNavTaskData::AttemptSwap </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Attempts to swap the read and write buffers </p>
+
+</div>
+</div>
 <a id="abd7dc3032a6db2de4dae98b128e930b2" name="abd7dc3032a6db2de4dae98b128e930b2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abd7dc3032a6db2de4dae98b128e930b2">&#9670;&#160;</a></span>CleanUp()</h2>
 
@@ -145,49 +172,122 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a382f39cb8271b4b8c65eed28e8865bc7" name="a382f39cb8271b4b8c65eed28e8865bc7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a382f39cb8271b4b8c65eed28e8865bc7">&#9670;&#160;</a></span>OwnerID</h2>
+<a id="adb67e427795cdf5a71bd5f6b6dccb749" name="adb67e427795cdf5a71bd5f6b6dccb749"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb67e427795cdf5a71bd5f6b6dccb749">&#9670;&#160;</a></span>GetPathPoints()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int32 FNavTaskData::OwnerID</td>
+          <td class="memname">FORCEINLINE TArray&lt; FVector &gt; &amp; FNavTaskData::GetPathPoints </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
-<p>The related ID to this task data </p>
+<p>Returns the current readable path </p><dl class="section return"><dt>Returns</dt><dd>TArray of FVectors </dd></dl>
 
 </div>
 </div>
-<a id="a1a82c32afcbd5f7092d1d7edc405f28b" name="a1a82c32afcbd5f7092d1d7edc405f28b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1a82c32afcbd5f7092d1d7edc405f28b">&#9670;&#160;</a></span>PathPoints</h2>
+<a id="a057fa371fc88078f229e24438fff52f1" name="a057fa371fc88078f229e24438fff52f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a057fa371fc88078f229e24438fff52f1">&#9670;&#160;</a></span>StopThread()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">TArray&lt;FVector&gt; FNavTaskData::PathPoints</td>
+          <td class="memname">FORCEINLINE void FNavTaskData::StopThread </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
-<p>The latest path found </p>
+<p>If the FRunnable exists, stops the current thread, including the current pathfinding operation if it's running one </p>
 
 </div>
 </div>
-<a id="a3546806ef83b2afbafeefcb0298797bf" name="a3546806ef83b2afbafeefcb0298797bf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3546806ef83b2afbafeefcb0298797bf">&#9670;&#160;</a></span>Runnable</h2>
+<a id="ad63f5dd8cd803e14980d67dbc8e78cd6" name="ad63f5dd8cd803e14980d67dbc8e78cd6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad63f5dd8cd803e14980d67dbc8e78cd6">&#9670;&#160;</a></span>UpdateParameters()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="class_f_nav_swarms_runnable.html">FNavSwarmsRunnable</a>* FNavTaskData::Runnable</td>
+          <td class="memname">FORCEINLINE void FNavTaskData::UpdateParameters </td>
+          <td>(</td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>NewStart</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>NewEnd</em></span>&#160;) const</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
-<p>The thread currently running the query </p>
+<p>If the FRunnable exists, it updates the start and end location </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">NewStart</td><td>New start location </td></tr>
+    <tr><td class="paramname">NewEnd</td><td>New end location </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af9f703561208d138953033a59b6e7118" name="af9f703561208d138953033a59b6e7118"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9f703561208d138953033a59b6e7118">&#9670;&#160;</a></span>WriteResult()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FNavTaskData::WriteResult </td>
+          <td>(</td>
+          <td class="paramtype">const TArray&lt; FVector &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>Path</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Writes the path to the current write buffer </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Path</td><td>TArray of FVectors with the most up-to-date path </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

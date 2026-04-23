@@ -1,7 +1,5 @@
 var searchData=
 [
-  ['debugbounds_0',['DebugBounds',['../class_f_nav_swarms_debugger.html#a73985ba328b0504bb8c0913516e1f88f',1,'FNavSwarmsDebugger']]],
-  ['debugoccupiedgrid_1',['DebugOccupiedGrid',['../class_f_nav_swarms_debugger.html#a601407eb749c304513a7a4fad61ba962',1,'FNavSwarmsDebugger']]],
-  ['debugpathfinding_2',['DebugPathfinding',['../class_f_nav_swarms_debugger.html#a622f0ee78c96b0c684f7a4f2a1cc09db',1,'FNavSwarmsDebugger']]],
-  ['debugvoxelgrid_3',['DebugVoxelGrid',['../class_f_nav_swarms_debugger.html#ad2df9f7c22705aca4821ec6c1d5c91f0',1,'FNavSwarmsDebugger']]]
+  ['changeoccupiedstate_0',['ChangeOccupiedState',['../struct_f_nav_voxel.html#a92b474f6fc832e080cf091678bc85fc7',1,'FNavVoxel']]],
+  ['cleanup_1',['CleanUp',['../struct_f_nav_task_data.html#abd7dc3032a6db2de4dae98b128e930b2',1,'FNavTaskData']]]
 ];

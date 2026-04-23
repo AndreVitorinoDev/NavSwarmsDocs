@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -104,7 +104,7 @@ $(function(){initNavTree('class_f_nav_swarms_pathfinder.html','','class_f_nav_sw
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a4cc437952c166072b91524f176de8a16" id="r_a4cc437952c166072b91524f176de8a16"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4cc437952c166072b91524f176de8a16">FNavSwarmsPathfinder</a> (<a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> *NavDataAsset, TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt; &amp;NavVoxels)</td></tr>
-<tr class="memitem:a92b94ece0330a98ff5447bbd86b378bd" id="r_a92b94ece0330a98ff5447bbd86b378bd"><td class="memItemLeft" align="right" valign="top">TArray&lt; FVector &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92b94ece0330a98ff5447bbd86b378bd">FindPath</a> (<a class="el" href="struct_f_path_parameters.html">FPathParameters</a> &amp;PathParameters, const bool &amp;StopTask)</td></tr>
+<tr class="memitem:a775bfdf7d8bbacfe0c71623b1e7ab676" id="r_a775bfdf7d8bbacfe0c71623b1e7ab676"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a775bfdf7d8bbacfe0c71623b1e7ab676">FindPath</a> (<a class="el" href="struct_f_path_parameters.html">FPathParameters</a> &amp;PathParameters, const bool &amp;StopTask, TArray&lt; FVector &gt; &amp;ResultPath, int Generation, FBinaryHeap&lt; float &gt; &amp;Heap)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Custom A* pathfinding implementation for Nav Swarms plugin. </p>
@@ -146,21 +146,36 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a92b94ece0330a98ff5447bbd86b378bd" name="a92b94ece0330a98ff5447bbd86b378bd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a92b94ece0330a98ff5447bbd86b378bd">&#9670;&#160;</a></span>FindPath()</h2>
+<a id="a775bfdf7d8bbacfe0c71623b1e7ab676" name="a775bfdf7d8bbacfe0c71623b1e7ab676"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a775bfdf7d8bbacfe0c71623b1e7ab676">&#9670;&#160;</a></span>FindPath()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">TArray&lt; FVector &gt; FNavSwarmsPathfinder::FindPath </td>
+          <td class="memname">void FNavSwarmsPathfinder::FindPath </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="struct_f_path_parameters.html">FPathParameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>PathParameters</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const bool &amp;</td>          <td class="paramname"><span class="paramname"><em>StopTask</em></span>&#160;)</td>
+          <td class="paramtype">const bool &amp;</td>          <td class="paramname"><span class="paramname"><em>StopTask</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TArray&lt; FVector &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ResultPath</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>Generation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBinaryHeap&lt; float &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>Heap</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -168,6 +183,9 @@ Public Member Functions</h2></td></tr>
   <table class="params">
     <tr><td class="paramname">PathParameters</td><td>Specific parameters for this run of pathfinding </td></tr>
     <tr><td class="paramname">StopTask</td><td>Reference boolean to early stop the search </td></tr>
+    <tr><td class="paramname">ResultPath</td><td>TArray to store the results, dynamically resizes, never shrinks </td></tr>
+    <tr><td class="paramname">Generation</td><td>Current generation, used to invalidate only the voxels it needs to </td></tr>
+    <tr><td class="paramname">Heap</td><td>Cached heap </td></tr>
   </table>
   </dd>
 </dl>

@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -104,7 +104,7 @@ $(function(){initNavTree('class_f_nav_swarms_serializer.html','','class_f_nav_sw
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:acda26f2e7702887ac13bf5684cc6af72" id="r_acda26f2e7702887ac13bf5684cc6af72"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acda26f2e7702887ac13bf5684cc6af72">SaveToFile</a> (TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt; &amp;NavVoxels, const FString &amp;Name)</td></tr>
-<tr class="memitem:a39e9bf7bfcfa5ee755583196243dc26a" id="r_a39e9bf7bfcfa5ee755583196243dc26a"><td class="memItemLeft" align="right" valign="top">static TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a39e9bf7bfcfa5ee755583196243dc26a">LoadFromFile</a> (const FString &amp;Name)</td></tr>
+<tr class="memitem:acc5c0b50981a8c8472ed09043c01312c" id="r_acc5c0b50981a8c8472ed09043c01312c"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc5c0b50981a8c8472ed09043c01312c">LoadFromFile</a> (const FString &amp;Name, TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt; &amp;NavVoxels)</td></tr>
 <tr class="memitem:aa4e2f7b6f2e1dc991047ab47a0823687" id="r_aa4e2f7b6f2e1dc991047ab47a0823687"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa4e2f7b6f2e1dc991047ab47a0823687">RenameFile</a> (const FString &amp;Path, const FString &amp;NewName)</td></tr>
 <tr class="memitem:a4e9c3d4abea0410a093aed774235dd61" id="r_a4e9c3d4abea0410a093aed774235dd61"><td class="memItemLeft" align="right" valign="top">static FString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4e9c3d4abea0410a093aed774235dd61">GetFilePath</a> (const FString &amp;Name)</td></tr>
 </table>
@@ -145,8 +145,8 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a39e9bf7bfcfa5ee755583196243dc26a" name="a39e9bf7bfcfa5ee755583196243dc26a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a39e9bf7bfcfa5ee755583196243dc26a">&#9670;&#160;</a></span>LoadFromFile()</h2>
+<a id="acc5c0b50981a8c8472ed09043c01312c" name="acc5c0b50981a8c8472ed09043c01312c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc5c0b50981a8c8472ed09043c01312c">&#9670;&#160;</a></span>LoadFromFile()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -155,10 +155,14 @@ Static Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt; FNavSwarmsSerializer::LoadFromFile </td>
+          <td class="memname">void FNavSwarmsSerializer::LoadFromFile </td>
           <td>(</td>
-          <td class="paramtype">const FString &amp;</td>          <td class="paramname"><span class="paramname"><em>Name</em></span></td><td>)</td>
+          <td class="paramtype">const FString &amp;</td>          <td class="paramname"><span class="paramname"><em>Name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>NavVoxels</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -170,10 +174,10 @@ Static Public Member Functions</h2></td></tr>
 <p>Reads the FNavVoxels array from a .vox file with the given name </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">Name</td><td>Name of the file to be loaded </td></tr>
+    <tr><td class="paramname">NavVoxels</td><td>Array to fill in </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A copy of the array loaded </dd></dl>
 
 </div>
 </div>

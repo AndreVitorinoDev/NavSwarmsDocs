@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -104,9 +104,9 @@ $(function(){initNavTree('class_f_nav_swarms_debugger.html','','class_f_nav_swar
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ad2df9f7c22705aca4821ec6c1d5c91f0" id="r_ad2df9f7c22705aca4821ec6c1d5c91f0"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2df9f7c22705aca4821ec6c1d5c91f0">DebugVoxelGrid</a> (const UWorld *World, const FVector &amp;Center, const FIntVector &amp;VoxelCount, const uint32 VoxelSize)</td></tr>
-<tr class="memitem:a601407eb749c304513a7a4fad61ba962" id="r_a601407eb749c304513a7a4fad61ba962"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a601407eb749c304513a7a4fad61ba962">DebugOccupiedGrid</a> (const UWorld *World, const FVector &amp;CameraPosition, const TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt; &amp;NavVoxels, const uint32 VoxelSize)</td></tr>
+<tr class="memitem:a11bcf426f26e819601224d02f81ea189" id="r_a11bcf426f26e819601224d02f81ea189"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a11bcf426f26e819601224d02f81ea189">DebugOccupiedGrid</a> (const UWorld *World, const FVector &amp;CameraPosition, const FVector &amp;CameraDirection, const TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt; &amp;NavVoxels, const <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> *Asset)</td></tr>
 <tr class="memitem:a73985ba328b0504bb8c0913516e1f88f" id="r_a73985ba328b0504bb8c0913516e1f88f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73985ba328b0504bb8c0913516e1f88f">DebugBounds</a> (const UWorld *World, const FVector &amp;Location, const FVector &amp;BoundsExtend)</td></tr>
-<tr class="memitem:a622f0ee78c96b0c684f7a4f2a1cc09db" id="r_a622f0ee78c96b0c684f7a4f2a1cc09db"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a622f0ee78c96b0c684f7a4f2a1cc09db">DebugPathfinding</a> (const UWorld *World, const TMap&lt; int32, <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a> &gt; &amp;Paths)</td></tr>
+<tr class="memitem:a1c00528fa8190830ebafc0c6e190ba31" id="r_a1c00528fa8190830ebafc0c6e190ba31"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c00528fa8190830ebafc0c6e190ba31">DebugPathfinding</a> (const UWorld *World, TMap&lt; int32, <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a> &gt; &amp;Paths)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Utility methods to debug a navigation grid. </p>
@@ -143,7 +143,7 @@ Static Public Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Shows a yellow outline of the area the volume is going to overlap </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Shows a colored outline of the area the volume is going to overlap </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">World</td><td>Current level </td></tr>
     <tr><td class="paramname">Location</td><td>World center of the grid </td></tr>
@@ -154,8 +154,8 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a601407eb749c304513a7a4fad61ba962" name="a601407eb749c304513a7a4fad61ba962"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a601407eb749c304513a7a4fad61ba962">&#9670;&#160;</a></span>DebugOccupiedGrid()</h2>
+<a id="a11bcf426f26e819601224d02f81ea189" name="a11bcf426f26e819601224d02f81ea189"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11bcf426f26e819601224d02f81ea189">&#9670;&#160;</a></span>DebugOccupiedGrid()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -176,12 +176,17 @@ Static Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>CameraDirection</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">const TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>NavVoxels</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const uint32</td>          <td class="paramname"><span class="paramname"><em>VoxelSize</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> *</td>          <td class="paramname"><span class="paramname"><em>Asset</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -194,16 +199,17 @@ Static Public Member Functions</h2></td></tr>
   <table class="params">
     <tr><td class="paramname">World</td><td>Current level </td></tr>
     <tr><td class="paramname">CameraPosition</td><td>World location of the camera </td></tr>
+    <tr><td class="paramname">CameraDirection</td><td>Direction the camera is facing </td></tr>
     <tr><td class="paramname">NavVoxels</td><td>Grid of voxels </td></tr>
-    <tr><td class="paramname">VoxelSize</td><td>Total size of a singular voxel </td></tr>
+    <tr><td class="paramname">Asset</td><td>Data asset to debug </td></tr>
   </table>
   </dd>
 </dl>
 
 </div>
 </div>
-<a id="a622f0ee78c96b0c684f7a4f2a1cc09db" name="a622f0ee78c96b0c684f7a4f2a1cc09db"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a622f0ee78c96b0c684f7a4f2a1cc09db">&#9670;&#160;</a></span>DebugPathfinding()</h2>
+<a id="a1c00528fa8190830ebafc0c6e190ba31" name="a1c00528fa8190830ebafc0c6e190ba31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c00528fa8190830ebafc0c6e190ba31">&#9670;&#160;</a></span>DebugPathfinding()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -219,7 +225,7 @@ Static Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const TMap&lt; int32, <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>Paths</em></span>&#160;)</td>
+          <td class="paramtype">TMap&lt; int32, <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>Paths</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -228,7 +234,7 @@ Static Public Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Shows in yellow the lines from the path with a blue sphere at each point </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Shows lines from the path with a sphere at each point </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">World</td><td>Current level </td></tr>
     <tr><td class="paramname">Paths</td><td>Map of registered agents and tasks </td></tr>

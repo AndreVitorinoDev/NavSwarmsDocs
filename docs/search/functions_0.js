@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['cleanup_0',['CleanUp',['../struct_f_nav_task_data.html#abd7dc3032a6db2de4dae98b128e930b2',1,'FNavTaskData']]]
+  ['attemptswap_0',['AttemptSwap',['../struct_f_nav_task_data.html#a0021a994287f48ee8453aff6396fa689',1,'FNavTaskData']]]
 ];

@@ -24,5 +24,8 @@ var hierarchy =
     ] ],
     [ "UDataAsset", null, [
       [ "UNavSwarmsDataAsset", "class_u_nav_swarms_data_asset.html", null ]
+    ] ],
+    [ "UDeveloperSettings", null, [
+      [ "UNavSwarmsSettings", "class_u_nav_swarms_settings.html", null ]
     ] ]
 ];

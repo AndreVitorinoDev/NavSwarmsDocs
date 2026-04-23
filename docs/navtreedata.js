@@ -25,20 +25,31 @@
 var NAVTREE =
 [
   [ "NavSwarms", "index.html", [
-    [ "Getting started", "index.html#autotoc_md1", null ],
-    [ "First steps", "index.html#autotoc_md2", null ],
+    [ "Key Features", "index.html#autotoc_md2", null ],
+    [ "Requirements", "index.html#autotoc_md4", null ],
+    [ "Installation", "index.html#autotoc_md6", null ],
+    [ "Quick Start", "index.html#autotoc_md8", null ],
+    [ "Notes &amp; Limitations", "index.html#autotoc_md10", null ],
     [ "Blueprint API", "md__extra_documentation_2_blueprints_a_p_i.html", [
-      [ "Get NavManager Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md4", null ],
-      [ "Start Pathfind To Actor Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md6", null ],
-      [ "Start Pathfind To Location Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md8", null ],
-      [ "Stop Pathfinding on Actor Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md10", null ],
-      [ "Get Path For Actor Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md12", null ],
-      [ "Get Path Point at Distance Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md14", null ],
-      [ "Get Heading Vector at Distance Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md16", null ],
-      [ "Update Path Parameters Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md18", null ]
+      [ "Get NavManager Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md13", null ],
+      [ "Start Pathfind To Actor Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md15", null ],
+      [ "Start Pathfind To Location Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md17", null ],
+      [ "Stop Pathfinding on Actor Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md19", null ],
+      [ "Get Path For Actor Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md21", null ],
+      [ "Get Path Point at Distance Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md23", null ],
+      [ "Get Heading Vector at Distance Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md25", null ],
+      [ "Update Path Parameters Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md27", null ]
     ] ],
-    [ "c++ API", "md__extra_documentation_2_code_a_p_i.html", null ],
-    [ "Future features", "md__extra_documentation_2_future_features.html", null ],
+    [ "ChangeLog", "md__extra_documentation_2_change_log.html", [
+      [ "Version beta 1.1.0", "md__extra_documentation_2_change_log.html#autotoc_md30", [
+        [ "Optimization", "md__extra_documentation_2_change_log.html#autotoc_md31", null ],
+        [ "Bugfixing", "md__extra_documentation_2_change_log.html#autotoc_md32", null ],
+        [ "Features", "md__extra_documentation_2_change_log.html#autotoc_md33", null ],
+        [ "Misc", "md__extra_documentation_2_change_log.html#autotoc_md34", null ]
+      ] ],
+      [ "Version beta 1.0.0", "md__extra_documentation_2_change_log.html#autotoc_md36", null ]
+    ] ],
+    [ "Roadmap", "md__extra_documentation_2_roadmap.html", null ],
     [ "Classes", "annotated.html", [
       [ "Class List", "annotated.html", "annotated_dup" ],
       [ "Class Index", "classes.html", null ],

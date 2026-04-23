@@ -1,7 +1,9 @@
 var struct_f_nav_task_data =
 [
+    [ "AttemptSwap", "struct_f_nav_task_data.html#a0021a994287f48ee8453aff6396fa689", null ],
     [ "CleanUp", "struct_f_nav_task_data.html#abd7dc3032a6db2de4dae98b128e930b2", null ],
-    [ "OwnerID", "struct_f_nav_task_data.html#a382f39cb8271b4b8c65eed28e8865bc7", null ],
-    [ "PathPoints", "struct_f_nav_task_data.html#a1a82c32afcbd5f7092d1d7edc405f28b", null ],
-    [ "Runnable", "struct_f_nav_task_data.html#a3546806ef83b2afbafeefcb0298797bf", null ]
+    [ "GetPathPoints", "struct_f_nav_task_data.html#adb67e427795cdf5a71bd5f6b6dccb749", null ],
+    [ "StopThread", "struct_f_nav_task_data.html#a057fa371fc88078f229e24438fff52f1", null ],
+    [ "UpdateParameters", "struct_f_nav_task_data.html#ad63f5dd8cd803e14980d67dbc8e78cd6", null ],
+    [ "WriteResult", "struct_f_nav_task_data.html#af9f703561208d138953033a59b6e7118", null ]
 ];

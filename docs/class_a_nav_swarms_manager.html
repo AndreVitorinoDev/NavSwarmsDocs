@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -103,24 +103,28 @@ $(function(){initNavTree('class_a_nav_swarms_manager.html','','class_a_nav_swarm
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a85dff1dae25ca0dd4d63f963c108e4e0" id="r_a85dff1dae25ca0dd4d63f963c108e4e0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_f_nav_swarms_pathfinder.html">FNavSwarmsPathfinder</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a85dff1dae25ca0dd4d63f963c108e4e0">GetPathfinder</a> () const</td></tr>
-<tr class="memitem:a169dae28f4139be82ab492451c87543e" id="r_a169dae28f4139be82ab492451c87543e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a169dae28f4139be82ab492451c87543e">StartPathSearchAsync</a> (int32 OwnerID, const FVector Start, const FVector End, const bool bIsPersistent=false, float DelayBetweenSearches=0)</td></tr>
-<tr class="memitem:ac027cf119f33c69afae1fdad66ea8751" id="r_ac027cf119f33c69afae1fdad66ea8751"><td class="memItemLeft" align="right" valign="top">TArray&lt; FVector &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac027cf119f33c69afae1fdad66ea8751">StartPathSearch</a> (const FVector Start, const FVector End) const</td></tr>
+<tr class="memitem:a20be6a009ab919d68313e649484836f7" id="r_a20be6a009ab919d68313e649484836f7"><td class="memItemLeft" align="right" valign="top">FORCEINLINE <a class="el" href="class_f_nav_swarms_pathfinder.html">FNavSwarmsPathfinder</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20be6a009ab919d68313e649484836f7">GetPathfinder</a> () const</td></tr>
+<tr class="memitem:a073b4e98a1dc70e8963ce2ee02091951" id="r_a073b4e98a1dc70e8963ce2ee02091951"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a073b4e98a1dc70e8963ce2ee02091951">StartPathSearchAsync</a> (int32 OwnerID, const FVector &amp;Start, const FVector &amp;End, const bool bIsPersistent=false, float DelayBetweenSearches=0)</td></tr>
+<tr class="memitem:a0873efc50d34eafbf58785859a8d0474" id="r_a0873efc50d34eafbf58785859a8d0474"><td class="memItemLeft" align="right" valign="top">TArray&lt; FVector &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0873efc50d34eafbf58785859a8d0474">StartPathSearch</a> (const FVector &amp;Start, const FVector &amp;End) const</td></tr>
 <tr class="memitem:ab8dd20fbba762005c919d8393f904d4c" id="r_ab8dd20fbba762005c919d8393f904d4c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab8dd20fbba762005c919d8393f904d4c">StopPathSearch</a> (const int32 OwnerID)</td></tr>
-<tr class="memitem:a1ed363a259c905418eadc9d26a98b57c" id="r_a1ed363a259c905418eadc9d26a98b57c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ed363a259c905418eadc9d26a98b57c">UpdatePathSearch</a> (const int32 OwnerID, const FVector NewStart, const FVector NewEnd)</td></tr>
+<tr class="memitem:aa726bbbb1777281b996714f409fdbcb8" id="r_aa726bbbb1777281b996714f409fdbcb8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa726bbbb1777281b996714f409fdbcb8">UpdatePathSearch</a> (const int32 OwnerID, const FVector &amp;NewStart, const FVector &amp;NewEnd)</td></tr>
 <tr class="memitem:a63a32835c0300777a8f11b19e19b63ad" id="r_a63a32835c0300777a8f11b19e19b63ad"><td class="memItemLeft" align="right" valign="top">TArray&lt; FVector &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63a32835c0300777a8f11b19e19b63ad">GetPathPoints</a> (const int32 OwnerID)</td></tr>
-<tr class="memitem:a8c63adcf6f3badffc1fd290ee1004d90" id="r_a8c63adcf6f3badffc1fd290ee1004d90"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c63adcf6f3badffc1fd290ee1004d90">RemoveFromNavManager</a> (const int32 OwnerID, bool RemoveInternalKey=true)</td></tr>
+<tr class="memitem:aac9140169bd5c498ac1da386573c495e" id="r_aac9140169bd5c498ac1da386573c495e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac9140169bd5c498ac1da386573c495e">RemoveFromNavManager</a> (const int32 OwnerID)</td></tr>
 <tr class="memitem:a062345205248cf0b5f954d288cd60e48" id="r_a062345205248cf0b5f954d288cd60e48"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a062345205248cf0b5f954d288cd60e48">OnPathReady</a> (const int32 OwnerID, const TArray&lt; FVector &gt; &amp;Path)</td></tr>
-<tr class="memitem:a68842b906d3c9775bf440530f7a6780d" id="r_a68842b906d3c9775bf440530f7a6780d"><td class="memItemLeft" align="right" valign="top">FVector&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68842b906d3c9775bf440530f7a6780d">GetPathPointAtDistance</a> (const int32 OwnerID, const FVector InitialLocation, const float Distance)</td></tr>
-<tr class="memitem:a7b70eb3fb71123240dbfaebc45c86c26" id="r_a7b70eb3fb71123240dbfaebc45c86c26"><td class="memItemLeft" align="right" valign="top">FVector&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b70eb3fb71123240dbfaebc45c86c26">GetHeadingVectorAtDistance</a> (const int32 OwnerID, const FVector InitialLocation, const float Distance, const float ScaleFactor)</td></tr>
+<tr class="memitem:aeef09c0ef1936ee3a67cf3893c52103d" id="r_aeef09c0ef1936ee3a67cf3893c52103d"><td class="memItemLeft" align="right" valign="top">FVector&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeef09c0ef1936ee3a67cf3893c52103d">GetPathPointAtDistance</a> (const int32 OwnerID, const FVector &amp;InitialLocation, const float Distance)</td></tr>
+<tr class="memitem:a0e73d1ef51f6bc082192fe1ab4aff47e" id="r_a0e73d1ef51f6bc082192fe1ab4aff47e"><td class="memItemLeft" align="right" valign="top">FVector&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e73d1ef51f6bc082192fe1ab4aff47e">GetHeadingVectorAtDistance</a> (const int32 OwnerID, const FVector &amp;InitialLocation, const float Distance, const float ScaleFactor)</td></tr>
+<tr class="memitem:abb17c207a122eb97ada8de8ceccc9cd9" id="r_abb17c207a122eb97ada8de8ceccc9cd9"><td class="memItemLeft" align="right" valign="top">FVector&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb17c207a122eb97ada8de8ceccc9cd9">GetRandomLocation</a> ()</td></tr>
+<tr class="memitem:a53c732288cca630c1f2cbbd8cb3850cc" id="r_a53c732288cca630c1f2cbbd8cb3850cc"><td class="memItemLeft" align="right" valign="top">FVector&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a53c732288cca630c1f2cbbd8cb3850cc">GetRandomLocationInSphere</a> (const FVector &amp;InitialLocation, float Radius)</td></tr>
+<tr class="memitem:abdcfd5319db4f61920867c2c2ee858de" id="r_abdcfd5319db4f61920867c2c2ee858de"><td class="memItemLeft" align="right" valign="top"><a id="abdcfd5319db4f61920867c2c2ee858de" name="abdcfd5319db4f61920867c2c2ee858de"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>MarkAreaNonNavigable</b> (const FVector &amp;Location, const FVector &amp;HalfExtends)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Entry point for all navigation logic. </p>
 <p>This class is responsible for holding the information about the current grid and managing pathfinding queries, a scene that requires pathfinding has to have one with an associated FNavSwarmsDataAsset</p>
 <dl class="section remark"><dt>Remarks</dt><dd>should be possible to use more than one per scene, however, <a class="el" href="class_u_nav_swarms_function_library.html" title="Blueprint helper class.">UNavSwarmsFunctionLibrary</a> will only work for the first one it finds unless a specific <a class="el" href="class_a_nav_swarms_manager.html" title="Entry point for all navigation logic.">ANavSwarmsManager</a> is given. </dd></dl>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a7b70eb3fb71123240dbfaebc45c86c26" name="a7b70eb3fb71123240dbfaebc45c86c26"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7b70eb3fb71123240dbfaebc45c86c26">&#9670;&#160;</a></span>GetHeadingVectorAtDistance()</h2>
+<a id="a0e73d1ef51f6bc082192fe1ab4aff47e" name="a0e73d1ef51f6bc082192fe1ab4aff47e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e73d1ef51f6bc082192fe1ab4aff47e">&#9670;&#160;</a></span>GetHeadingVectorAtDistance()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -133,7 +137,7 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const FVector</td>          <td class="paramname"><span class="paramname"><em>InitialLocation</em></span>, </td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>InitialLocation</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -147,7 +151,7 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Finds the direction from the initial location to a point on the path at the given distance, the point is always towards the end of the path. </p><dl class="section remark"><dt>Remarks</dt><dd>Internally call <a class="el" href="#a68842b906d3c9775bf440530f7a6780d">GetPathPointAtDistance()</a> </dd></dl>
+<p>Finds the direction from the initial location to a point on the path at the given distance, the point is always towards the end of the path. </p><dl class="section remark"><dt>Remarks</dt><dd>Internally call <a class="el" href="#aeef09c0ef1936ee3a67cf3893c52103d">GetPathPointAtDistance()</a> </dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">OwnerID</td><td>Unique ID to start, stop or get the path </td></tr>
@@ -161,8 +165,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a85dff1dae25ca0dd4d63f963c108e4e0" name="a85dff1dae25ca0dd4d63f963c108e4e0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a85dff1dae25ca0dd4d63f963c108e4e0">&#9670;&#160;</a></span>GetPathfinder()</h2>
+<a id="a20be6a009ab919d68313e649484836f7" name="a20be6a009ab919d68313e649484836f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20be6a009ab919d68313e649484836f7">&#9670;&#160;</a></span>GetPathfinder()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -171,7 +175,7 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="class_f_nav_swarms_pathfinder.html">FNavSwarmsPathfinder</a> * ANavSwarmsManager::GetPathfinder </td>
+          <td class="memname">FORCEINLINE <a class="el" href="class_f_nav_swarms_pathfinder.html">FNavSwarmsPathfinder</a> * ANavSwarmsManager::GetPathfinder </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -187,8 +191,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a68842b906d3c9775bf440530f7a6780d" name="a68842b906d3c9775bf440530f7a6780d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a68842b906d3c9775bf440530f7a6780d">&#9670;&#160;</a></span>GetPathPointAtDistance()</h2>
+<a id="aeef09c0ef1936ee3a67cf3893c52103d" name="aeef09c0ef1936ee3a67cf3893c52103d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeef09c0ef1936ee3a67cf3893c52103d">&#9670;&#160;</a></span>GetPathPointAtDistance()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -201,7 +205,7 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const FVector</td>          <td class="paramname"><span class="paramname"><em>InitialLocation</em></span>, </td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>InitialLocation</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -237,13 +241,63 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns the most up-to-date path for that ID </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Returns the most up-to-date path for that ID </p><dl class="section remark"><dt>Remarks</dt><dd>The path is reversed, first index is the path end, last index is the path start </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">OwnerID</td><td>Unique ID to start, stop or get the path </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A list of vectors from the given start to end </dd></dl>
+
+</div>
+</div>
+<a id="abb17c207a122eb97ada8de8ceccc9cd9" name="abb17c207a122eb97ada8de8ceccc9cd9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb17c207a122eb97ada8de8ceccc9cd9">&#9670;&#160;</a></span>GetRandomLocation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FVector ANavSwarmsManager::GetRandomLocation </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Finds a random location inside the voxel grid </p><dl class="section return"><dt>Returns</dt><dd>A location inside the grid </dd></dl>
+<dl class="section remark"><dt>Remarks</dt><dd>The location is sure to be un-occupied </dd></dl>
+
+</div>
+</div>
+<a id="a53c732288cca630c1f2cbbd8cb3850cc" name="a53c732288cca630c1f2cbbd8cb3850cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53c732288cca630c1f2cbbd8cb3850cc">&#9670;&#160;</a></span>GetRandomLocationInSphere()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FVector ANavSwarmsManager::GetRandomLocationInSphere </td>
+          <td>(</td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>InitialLocation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>Radius</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Finds a random location inside a sphere around the given location </p><dl class="section remark"><dt>Remarks</dt><dd>It returns InitialLocation if it can't find a voxel </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InitialLocation</td><td>Center of the sphere </td></tr>
+    <tr><td class="paramname">Radius</td><td>Radius of the sphere </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A location inside the grid </dd></dl>
 
 </div>
 </div>
@@ -275,8 +329,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a8c63adcf6f3badffc1fd290ee1004d90" name="a8c63adcf6f3badffc1fd290ee1004d90"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8c63adcf6f3badffc1fd290ee1004d90">&#9670;&#160;</a></span>RemoveFromNavManager()</h2>
+<a id="aac9140169bd5c498ac1da386573c495e" name="aac9140169bd5c498ac1da386573c495e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac9140169bd5c498ac1da386573c495e">&#9670;&#160;</a></span>RemoveFromNavManager()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -284,28 +338,22 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void ANavSwarmsManager::RemoveFromNavManager </td>
           <td>(</td>
-          <td class="paramtype">const int32</td>          <td class="paramname"><span class="paramname"><em>OwnerID</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">const int32</td>          <td class="paramname"><span class="paramname"><em>OwnerID</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>RemoveInternalKey</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Removes the given ID from the internal stored data, useful when the owner gets destroyed </p><dl class="section remark"><dt>Remarks</dt><dd>if possible try to reuse the ID, this avoids array reallocations. </dd></dl>
-<dl class="params"><dt>Parameters</dt><dd>
+<p>Removes the given ID from the internal stored data, useful when the owner gets destroyed </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">OwnerID</td><td>Unique ID to start, stop or get the path </td></tr>
-    <tr><td class="paramname">RemoveInternalKey</td><td>If it should remove the internal key to index to paths and ownerIDs </td></tr>
   </table>
   </dd>
 </dl>
 
 </div>
 </div>
-<a id="ac027cf119f33c69afae1fdad66ea8751" name="ac027cf119f33c69afae1fdad66ea8751"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac027cf119f33c69afae1fdad66ea8751">&#9670;&#160;</a></span>StartPathSearch()</h2>
+<a id="a0873efc50d34eafbf58785859a8d0474" name="a0873efc50d34eafbf58785859a8d0474"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0873efc50d34eafbf58785859a8d0474">&#9670;&#160;</a></span>StartPathSearch()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -313,12 +361,12 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">TArray&lt; FVector &gt; ANavSwarmsManager::StartPathSearch </td>
           <td>(</td>
-          <td class="paramtype">const FVector</td>          <td class="paramname"><span class="paramname"><em>Start</em></span>, </td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>Start</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const FVector</td>          <td class="paramname"><span class="paramname"><em>End</em></span>&#160;) const</td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>End</em></span>&#160;) const</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -334,8 +382,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a169dae28f4139be82ab492451c87543e" name="a169dae28f4139be82ab492451c87543e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a169dae28f4139be82ab492451c87543e">&#9670;&#160;</a></span>StartPathSearchAsync()</h2>
+<a id="a073b4e98a1dc70e8963ce2ee02091951" name="a073b4e98a1dc70e8963ce2ee02091951"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a073b4e98a1dc70e8963ce2ee02091951">&#9670;&#160;</a></span>StartPathSearchAsync()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -348,12 +396,12 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const FVector</td>          <td class="paramname"><span class="paramname"><em>Start</em></span>, </td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>Start</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const FVector</td>          <td class="paramname"><span class="paramname"><em>End</em></span>, </td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>End</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -405,8 +453,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a1ed363a259c905418eadc9d26a98b57c" name="a1ed363a259c905418eadc9d26a98b57c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1ed363a259c905418eadc9d26a98b57c">&#9670;&#160;</a></span>UpdatePathSearch()</h2>
+<a id="aa726bbbb1777281b996714f409fdbcb8" name="aa726bbbb1777281b996714f409fdbcb8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa726bbbb1777281b996714f409fdbcb8">&#9670;&#160;</a></span>UpdatePathSearch()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -419,16 +467,16 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const FVector</td>          <td class="paramname"><span class="paramname"><em>NewStart</em></span>, </td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>NewStart</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const FVector</td>          <td class="paramname"><span class="paramname"><em>NewEnd</em></span>&#160;)</td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>NewEnd</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Updates the currently running thread with the given ID with new parameters </p><dl class="section remark"><dt>Remarks</dt><dd>It only takes effect on the next search, also, if the thread is not persistent it does nothing </dd></dl>
+<p>Updates the currently running thread with the given ID with new parameters </p><dl class="section remark"><dt>Remarks</dt><dd>It only takes effect on the next search. If the thread is not persistent it does nothing. In case the OwnerID still exists but the thread was interrupted or killed, call <a class="el" href="#a073b4e98a1dc70e8963ce2ee02091951">StartPathSearchAsync()</a> to recreate the thread. </dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">OwnerID</td><td>Unique ID to start, stop or get the path </td></tr>

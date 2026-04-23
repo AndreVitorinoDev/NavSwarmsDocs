@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -99,13 +99,13 @@ $(function(){initNavTree('struct_f_nav_voxel.html','',''); });
 <p>This is the complete list of members for <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a>, including all inherited members.</p>
 <table class="directory">
   <tr class="even"><td class="entry"><a class="el" href="struct_f_nav_voxel.html#a8537ba65de9935ebbed29ce6bcacf4c9">bIsObstacle</a></td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"></td></tr>
-  <tr bgcolor="#f0f0f0" class="odd"><td class="entry"><b>FNavVoxel</b>() (defined in <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a>)</td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr bgcolor="#f0f0f0" class="even"><td class="entry"><b>FNavVoxel</b>(const FVector &amp;WorldLocation, const uint32 SelfIndex, const bool bIsObstacle, const TArray&lt; int &gt; Neighbours) (defined in <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a>)</td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="struct_f_nav_voxel.html#acd1e598aec1239169d39caeab73bd0f3">Index</a></td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="struct_f_nav_voxel.html#ad014213dd1d2665b1f05cf8ccbf9e3e9">Neighbours</a></td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="struct_f_nav_voxel.html#a32d222133addab9431ccafee8400804b">operator&lt;&lt;</a>(FArchive &amp;Ar, FNavVoxel &amp;Voxel)</td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"><span class="mlabel">friend</span></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="struct_f_nav_voxel.html#a13e8253bbc13181fe9f23fcceb6460a9">operator==</a>(const FNavVoxel &amp;Other) const</td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="struct_f_nav_voxel.html#a2941bb48c1f37b89cd5d2c2566c89226">WorldLocation</a></td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="struct_f_nav_voxel.html#a92b474f6fc832e080cf091678bc85fc7">ChangeOccupiedState</a>(const bool State)</td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr bgcolor="#f0f0f0" class="even"><td class="entry"><b>FNavVoxel</b>() (defined in <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a>)</td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr bgcolor="#f0f0f0" class="odd"><td class="entry"><b>FNavVoxel</b>(const bool bIsObstacle, const bool bIsOccupied) (defined in <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a>)</td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr bgcolor="#f0f0f0" class="even"><td class="entry"><b>FNavVoxel</b>(const FNavVoxel &amp;Other) (defined in <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a>)</td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="struct_f_nav_voxel.html#a62daf42c84c4e3fbf7aece7087c3c501">GetIsOccupied</a>() const</td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="struct_f_nav_voxel.html#a32d222133addab9431ccafee8400804b">operator&lt;&lt;</a>(FArchive &amp;Ar, FNavVoxel &amp;Voxel)</td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"><span class="mlabel">friend</span></td></tr>
+  <tr bgcolor="#f0f0f0" class="odd"><td class="entry"><b>operator=</b>(const FNavVoxel &amp;Other) (defined in <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a>)</td><td class="entry"><a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
 </table></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -103,16 +103,18 @@ $(function(){initNavTree('struct_f_nav_voxel.html','','struct_f_nav_voxel-member
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ac07a90e7d6db66f83d11bb5591667f37" id="r_ac07a90e7d6db66f83d11bb5591667f37"><td class="memItemLeft" align="right" valign="top"><a id="ac07a90e7d6db66f83d11bb5591667f37" name="ac07a90e7d6db66f83d11bb5591667f37"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>FNavVoxel</b> (const FVector &amp;<a class="el" href="#a2941bb48c1f37b89cd5d2c2566c89226">WorldLocation</a>, const uint32 SelfIndex, const bool <a class="el" href="#a8537ba65de9935ebbed29ce6bcacf4c9">bIsObstacle</a>, const TArray&lt; int &gt; <a class="el" href="#ad014213dd1d2665b1f05cf8ccbf9e3e9">Neighbours</a>)</td></tr>
-<tr class="memitem:a13e8253bbc13181fe9f23fcceb6460a9" id="r_a13e8253bbc13181fe9f23fcceb6460a9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a13e8253bbc13181fe9f23fcceb6460a9">operator==</a> (const <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &amp;Other) const</td></tr>
+<tr class="memitem:a8dc7686ae13bba3e99259b8dacd4dad5" id="r_a8dc7686ae13bba3e99259b8dacd4dad5"><td class="memItemLeft" align="right" valign="top"><a id="a8dc7686ae13bba3e99259b8dacd4dad5" name="a8dc7686ae13bba3e99259b8dacd4dad5"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FNavVoxel</b> (const bool <a class="el" href="#a8537ba65de9935ebbed29ce6bcacf4c9">bIsObstacle</a>, const bool bIsOccupied)</td></tr>
+<tr class="memitem:a7853b9519a986aba3171deaeae9eb5c1" id="r_a7853b9519a986aba3171deaeae9eb5c1"><td class="memItemLeft" align="right" valign="top"><a id="a7853b9519a986aba3171deaeae9eb5c1" name="a7853b9519a986aba3171deaeae9eb5c1"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FNavVoxel</b> (const <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &amp;Other)</td></tr>
+<tr class="memitem:a62daf42c84c4e3fbf7aece7087c3c501" id="r_a62daf42c84c4e3fbf7aece7087c3c501"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a62daf42c84c4e3fbf7aece7087c3c501">GetIsOccupied</a> () const</td></tr>
+<tr class="memitem:a92b474f6fc832e080cf091678bc85fc7" id="r_a92b474f6fc832e080cf091678bc85fc7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92b474f6fc832e080cf091678bc85fc7">ChangeOccupiedState</a> (const bool State)</td></tr>
+<tr class="memitem:a503b749c82d77361227122c3067fa171" id="r_a503b749c82d77361227122c3067fa171"><td class="memItemLeft" align="right" valign="top"><a id="a503b749c82d77361227122c3067fa171" name="a503b749c82d77361227122c3067fa171"></a>
+<a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (const <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &amp;Other)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a2941bb48c1f37b89cd5d2c2566c89226" id="r_a2941bb48c1f37b89cd5d2c2566c89226"><td class="memItemLeft" align="right" valign="top">FVector&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2941bb48c1f37b89cd5d2c2566c89226">WorldLocation</a></td></tr>
-<tr class="memitem:acd1e598aec1239169d39caeab73bd0f3" id="r_acd1e598aec1239169d39caeab73bd0f3"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd1e598aec1239169d39caeab73bd0f3">Index</a></td></tr>
 <tr class="memitem:a8537ba65de9935ebbed29ce6bcacf4c9" id="r_a8537ba65de9935ebbed29ce6bcacf4c9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8537ba65de9935ebbed29ce6bcacf4c9">bIsObstacle</a></td></tr>
-<tr class="memitem:ad014213dd1d2665b1f05cf8ccbf9e3e9" id="r_ad014213dd1d2665b1f05cf8ccbf9e3e9"><td class="memItemLeft" align="right" valign="top">TArray&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad014213dd1d2665b1f05cf8ccbf9e3e9">Neighbours</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
@@ -120,11 +122,10 @@ Friends</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Individual Voxel in a grid. </p>
-<p>Holds only it's most important values such has position, self index in the grid array and if it's occupied or free. Should not be modified after creation or loading.</p>
-<dl class="section remark"><dt>Remarks</dt><dd>Neighbours array doesn't have a fixed size due to voxels on sides and corners of the grid, however, other voxels are expected to have 26 unique neighbours (All adjacent voxels including diagonal ones). </dd></dl>
+<p>Holds if it's obstacle or a free chunk of space, can be modified during runtime with <a class="el" href="#a92b474f6fc832e080cf091678bc85fc7">ChangeOccupiedState()</a> (thread safe) </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a13e8253bbc13181fe9f23fcceb6460a9" name="a13e8253bbc13181fe9f23fcceb6460a9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a13e8253bbc13181fe9f23fcceb6460a9">&#9670;&#160;</a></span>operator==()</h2>
+<a id="a92b474f6fc832e080cf091678bc85fc7" name="a92b474f6fc832e080cf091678bc85fc7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92b474f6fc832e080cf091678bc85fc7">&#9670;&#160;</a></span>ChangeOccupiedState()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -133,9 +134,35 @@ Friends</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool FNavVoxel::operator== </td>
+          <td class="memname">void FNavVoxel::ChangeOccupiedState </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>Other</em></span></td><td>)</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>State</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Dynamically changes the navigability of this voxel </p>
+
+</div>
+</div>
+<a id="a62daf42c84c4e3fbf7aece7087c3c501" name="a62daf42c84c4e3fbf7aece7087c3c501"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62daf42c84c4e3fbf7aece7087c3c501">&#9670;&#160;</a></span>GetIsOccupied()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FNavVoxel::GetIsOccupied </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
@@ -145,13 +172,7 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>This override does not compare the whole voxel, only if the indexes match </p><dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">Other</td><td>Voxel to compare to </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>True if the voxels match </dd></dl>
+<p>Dynamically changes the navigability of this voxel </p>
 
 </div>
 </div>
@@ -205,52 +226,7 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Marks this voxel as occupied or free </p>
-
-</div>
-</div>
-<a id="acd1e598aec1239169d39caeab73bd0f3" name="acd1e598aec1239169d39caeab73bd0f3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acd1e598aec1239169d39caeab73bd0f3">&#9670;&#160;</a></span>Index</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">int FNavVoxel::Index</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Self index on the grid linear array stored in FNavSwarmsManager </p>
-
-</div>
-</div>
-<a id="ad014213dd1d2665b1f05cf8ccbf9e3e9" name="ad014213dd1d2665b1f05cf8ccbf9e3e9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad014213dd1d2665b1f05cf8ccbf9e3e9">&#9670;&#160;</a></span>Neighbours</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">TArray&lt;int&gt; FNavVoxel::Neighbours</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Array of indexes of all the adjacent voxels in the grid linear array stored in FNavSwarmsManager </p>
-
-</div>
-</div>
-<a id="a2941bb48c1f37b89cd5d2c2566c89226" name="a2941bb48c1f37b89cd5d2c2566c89226"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2941bb48c1f37b89cd5d2c2566c89226">&#9670;&#160;</a></span>WorldLocation</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">FVector FNavVoxel::WorldLocation</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>World location of the voxel </p>
+<p>Marks this voxel as an obstacle or free </p>
 
 </div>
 </div>

@@ -1,9 +1,7 @@
 var struct_f_nav_voxel =
 [
-    [ "operator==", "struct_f_nav_voxel.html#a13e8253bbc13181fe9f23fcceb6460a9", null ],
+    [ "ChangeOccupiedState", "struct_f_nav_voxel.html#a92b474f6fc832e080cf091678bc85fc7", null ],
+    [ "GetIsOccupied", "struct_f_nav_voxel.html#a62daf42c84c4e3fbf7aece7087c3c501", null ],
     [ "operator<<", "struct_f_nav_voxel.html#a32d222133addab9431ccafee8400804b", null ],
-    [ "bIsObstacle", "struct_f_nav_voxel.html#a8537ba65de9935ebbed29ce6bcacf4c9", null ],
-    [ "Index", "struct_f_nav_voxel.html#acd1e598aec1239169d39caeab73bd0f3", null ],
-    [ "Neighbours", "struct_f_nav_voxel.html#ad014213dd1d2665b1f05cf8ccbf9e3e9", null ],
-    [ "WorldLocation", "struct_f_nav_voxel.html#a2941bb48c1f37b89cd5d2c2566c89226", null ]
+    [ "bIsObstacle", "struct_f_nav_voxel.html#a8537ba65de9935ebbed29ce6bcacf4c9", null ]
 ];

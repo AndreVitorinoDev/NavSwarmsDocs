@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -96,36 +96,67 @@ $(function(){initNavTree('index.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md__c_1_2_users_2andre_2_documents_2_unreal_01_projects_2_andre_a_i_navigation_2_plugins_2_nav_swarms_2_r_e_a_d_m_e"></a></p>
-<p>NavSwarms is a Unreal plugin to provide 3D pathfinding for Unreal Engine 5. Primarily designed for baking large voxel grids, and using the provided ANavSwarmsManager to queue pathfinding queries using an optimized custom A* algorithm.</p>
-<p>This plugin is focused on providing an easy and efficient way to manage aerial AI which needs a system that is not covered by the Unreal native AI navigation system.</p>
-<p>Key features:</p><ul>
-<li>Navigation Manager Actor for configuring the map navigation grid</li>
-<li>API to manage pathfinding queries and retrieve finished paths</li>
-<li>Threaded pathfinding which can run continuously or just once</li>
-<li>Baked pathfinding grid, allowing fast load on large maps</li>
-<li>Efficient debug visualization of grid size, occupied voxels and even current paths</li>
-</ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
-Getting started</h1>
-<p>Create a new folder entitled <span class="tt">NavSwarms</span> inside the <span class="tt">Plugins</span> folder on your Unreal project, if there's no <span class="tt">Plugins</span> folder you can create a new folder with that exact name.</p>
-<p>Then either extract the contents to the <span class="tt">NavSwarms</span> folder if you downloaded the <span class="tt">.zip</span> file, or clone the project to that folder.</p>
-<p>Make sure that Visual Studio 2022 is also installed with the <span class="tt">game development with C++</span> modules.</p>
-<p>Locate the <span class="tt">.uproject</span> of your project, right click and select <span class="tt">Generate Visual Studio Project</span></p>
-<p>Finally go to Edit-&gt;Plugins and make sure that the plugin is enabled, if it is already enabled don't worry, you can just skip this step.</p>
-<p>Documentation is always available for the latest release version <a href="https://andrevitorinodev.github.io/NavSwarmsDocs/">here</a>.</p>
+<blockquote class="doxtable">
+<p>3D voxel-based pathfinding for aerial AI in Unreal Engine 5. </p>
+</blockquote>
+<p>NavSwarms is an Unreal Engine 5 plugin that provides efficient 3D pathfinding through baked voxel grids. It is designed for aerial agents that require spatial navigation beyond what the native Unreal navigation system offers, using a threaded, optimized A* implementation managed through a dedicated Actor component.</p>
+<hr  />
 <h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
-First steps</h1>
+Key Features</h1>
 <ul>
-<li>On the top right click the cube with the '+' green sign.</li>
-<li>Go to 'All Classes' and search for 'Nav Swarms Manager'</li>
-<li>Select the newly created object</li>
-<li>For starting off, toggle 'Debug Bounds' and 'Debug occupied'</li>
-<li>Choose the size of the grid by tweaking the 'Voxel Count' and 'Voxel Size', the actual size will be visualized with a yellow box</li>
-<li>Anywhere on your content folder create a new Data Asset by right clicking-&gt;Miscellaneous-&gt;Data Asset and searching for 'Nav Swarms Data Asset'</li>
-<li>You can open the newly created asset and choosing a name for the .vox file that will be generated, which you can afterwards assign to the 'Nav Swarms Data Asset' on the object you've previously created</li>
-<li>Finally you can hit 'Bake Nav Data' to generate your grid, if something went wrong the console will point you to the problem </li>
+<li><b>Navigation Manager Actor</b> — Central component for configuring and controlling the navigation grid at runtime and in-editor.</li>
+<li><b>Baked Voxel Grid</b> — Pre-computed navigation data for fast loading on large maps, stored as a <span class="tt">.vox</span> Data Asset.</li>
+<li><b>Threaded Pathfinding</b> — Queries run on a background thread, either continuously or on-demand, keeping the game thread unblocked.</li>
+<li><b>Query API</b> — Simple interface for submitting pathfinding requests and retrieving completed paths from game code.</li>
+<li><b>Debug Visualization</b> — In-editor tools to visualize grid bounds, occupied voxels, and active paths.</li>
 </ul>
-</div></div><!-- PageDoc -->
+<hr  />
+<h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Requirements</h1>
+<ul>
+<li>Unreal Engine 5.x</li>
+<li>Visual Studio 2022 with the <b>Game Development with C++</b> workload installed</li>
+<li>A C++-enabled Unreal project</li>
+</ul>
+<hr  />
+<h1 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Installation</h1>
+<ol type="1">
+<li>In your project's root directory, locate or create a <span class="tt">Plugins</span> folder.</li>
+<li>Inside it, create a subfolder named <span class="tt">NavSwarms</span>: <div class="fragment"><div class="line">YourProject/</div>
+<div class="line">└── Plugins/</div>
+<div class="line">    └── NavSwarms/</div>
+</div><!-- fragment --></li>
+<li>Extract the contents of the downloaded <span class="tt">.zip</span> into that folder, or clone this repository directly into it.</li>
+<li>Right-click your <span class="tt">.uproject</span> file and select <b>Generate Visual Studio Project Files</b>.</li>
+<li>Open your project, then navigate to <b>Edit → Plugins</b> and confirm that NavSwarms is enabled.</li>
+</ol>
+<p>Documentation for the latest release is available <a href="https://andrevitorinodev.github.io/NavSwarmsDocs/">here</a>.</p>
+<hr  />
+<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+Quick Start</h1>
+<ul>
+<li>Create a <b>NavSwarmsDataAsset</b> somewhere in your contents folder.</li>
+<li>Open the newly created asset and fill in the <b>Name</b> field.</li>
+<li>Place a <b>NavSwarmsManager</b> in your level.</li>
+<li>Select the actor and toggle <b>Debug Bounds</b>.</li>
+<li>Configure the <b>Voxel Count</b> and <b>Voxel Size</b>. You will see the debug bounds change accordingly.</li>
+<li>Create an array element on <b>Obstacle Query Channels</b> or/and <b>Shell Query Channels</b> in order for the baking process to know what are obstacles and what aren't.</li>
+<li>Assign the previously created data asset to the <b>Nav Swarms Data Asset</b> field.</li>
+<li>Click on the <b>Bake Nav Data</b> to generate and save your grid to disk.</li>
+</ul>
+<p>If something went wrong errors will be reported in the Output Log.</p>
+<hr  />
+<h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+Notes &amp; Limitations</h1>
+<ul>
+<li>NavSwarms is designed exclusively for <b>aerial agents</b> and does not integrate with Unreal's native Navigation Mesh system.</li>
+<li>The voxel grid is <b>static</b>, dynamic baking at runtime is not currently supported, runtime voxel modification will be supported in the near future.</li>
+<li>Grid baking is an editor-time operation. Baked data is stored and loaded from disk at runtime.</li>
+<li>Currently only supports box shapped areas, sphere and cylinder support will be supported in the near future</li>
+</ul>
+<hr  />
+ </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->
 </div><!-- doc-content -->

@@ -12,5 +12,6 @@ var annotated_dup =
     [ "FPathVoxel", "struct_f_path_voxel.html", "struct_f_path_voxel" ],
     [ "NavSwarms", "class_nav_swarms.html", null ],
     [ "UNavSwarmsDataAsset", "class_u_nav_swarms_data_asset.html", "class_u_nav_swarms_data_asset" ],
-    [ "UNavSwarmsFunctionLibrary", "class_u_nav_swarms_function_library.html", null ]
+    [ "UNavSwarmsFunctionLibrary", "class_u_nav_swarms_function_library.html", null ],
+    [ "UNavSwarmsSettings", "class_u_nav_swarms_settings.html", null ]
 ];

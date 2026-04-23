@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -98,13 +98,17 @@ $(function(){initNavTree('struct_f_nav_task_data.html','',''); });
 
 <p>This is the complete list of members for <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a>, including all inherited members.</p>
 <table class="directory">
-  <tr class="even"><td class="entry"><a class="el" href="struct_f_nav_task_data.html#abd7dc3032a6db2de4dae98b128e930b2">CleanUp</a>()</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr bgcolor="#f0f0f0" class="odd"><td class="entry"><b>FNavTaskData</b>() (defined in <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a>)</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"></td></tr>
-  <tr bgcolor="#f0f0f0" class="even"><td class="entry"><b>FNavTaskData</b>(const int32 OwnerID, FNavSwarmsRunnable *Runnable, const TArray&lt; FVector &gt; &amp;PathPoints) (defined in <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a>)</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr bgcolor="#f0f0f0" class="odd"><td class="entry"><b>FNavTaskData</b>(const int32 OwnerID, FNavSwarmsRunnable *Runnable) (defined in <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a>)</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="struct_f_nav_task_data.html#a382f39cb8271b4b8c65eed28e8865bc7">OwnerID</a></td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="struct_f_nav_task_data.html#a1a82c32afcbd5f7092d1d7edc405f28b">PathPoints</a></td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="struct_f_nav_task_data.html#a3546806ef83b2afbafeefcb0298797bf">Runnable</a></td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="struct_f_nav_task_data.html#a0021a994287f48ee8453aff6396fa689">AttemptSwap</a>()</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="struct_f_nav_task_data.html#abd7dc3032a6db2de4dae98b128e930b2">CleanUp</a>()</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr bgcolor="#f0f0f0" class="even"><td class="entry"><b>FNavTaskData</b>() (defined in <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a>)</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr bgcolor="#f0f0f0" class="odd"><td class="entry"><b>FNavTaskData</b>(const FNavTaskData &amp;Other) (defined in <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a>)</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="struct_f_nav_task_data.html#adb67e427795cdf5a71bd5f6b6dccb749">GetPathPoints</a>()</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr bgcolor="#f0f0f0" class="odd"><td class="entry"><b>HasThread</b>() const (defined in <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a>)</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr bgcolor="#f0f0f0" class="even"><td class="entry"><b>SetRunnable</b>(FNavSwarmsRunnable *InRunnable) (defined in <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a>)</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="struct_f_nav_task_data.html#a057fa371fc88078f229e24438fff52f1">StopThread</a>() const</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="struct_f_nav_task_data.html#ad63f5dd8cd803e14980d67dbc8e78cd6">UpdateParameters</a>(const FVector &amp;NewStart, const FVector &amp;NewEnd) const</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="struct_f_nav_task_data.html#af9f703561208d138953033a59b6e7118">WriteResult</a>(const TArray&lt; FVector &gt; &amp;Path)</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr bgcolor="#f0f0f0" class="even"><td class="entry"><b>~FNavTaskData</b>() (defined in <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a>)</td><td class="entry"><a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
 </table></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -105,13 +105,18 @@ $(function(){initNavTree('struct_f_path_voxel.html','','struct_f_path_voxel-memb
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ae17c5f27f0d175669d656f6491ca8441" id="r_ae17c5f27f0d175669d656f6491ca8441"><td class="memItemLeft" align="right" valign="top"><a id="ae17c5f27f0d175669d656f6491ca8441" name="ae17c5f27f0d175669d656f6491ca8441"></a>
 FORCEINLINE float&#160;</td><td class="memItemRight" valign="bottom"><b>GetCost</b> () const</td></tr>
+<tr class="memitem:ab7a0332e2ec0f90e6d18e451043547e3" id="r_ab7a0332e2ec0f90e6d18e451043547e3"><td class="memItemLeft" align="right" valign="top"><a id="ab7a0332e2ec0f90e6d18e451043547e3" name="ab7a0332e2ec0f90e6d18e451043547e3"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Reset</b> (const int CurrentGen)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a117b2c6b7a6db87a42fbe40da39586fb" id="r_a117b2c6b7a6db87a42fbe40da39586fb"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a117b2c6b7a6db87a42fbe40da39586fb">G_Cost</a></td></tr>
 <tr class="memitem:ab1a05ecc5c52a3e553b53725744af67b" id="r_ab1a05ecc5c52a3e553b53725744af67b"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab1a05ecc5c52a3e553b53725744af67b">H_Cost</a></td></tr>
 <tr class="memitem:a385acdcdf2026e5333604e3ed486be7f" id="r_a385acdcdf2026e5333604e3ed486be7f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a385acdcdf2026e5333604e3ed486be7f">ParentIndex</a></td></tr>
+<tr class="memitem:a3685b3bea3d2bf2131122a4384cdbcec" id="r_a3685b3bea3d2bf2131122a4384cdbcec"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3685b3bea3d2bf2131122a4384cdbcec">HasParent</a></td></tr>
 <tr class="memitem:ab692bf52fe36da046444c78bb51be4cf" id="r_ab692bf52fe36da046444c78bb51be4cf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab692bf52fe36da046444c78bb51be4cf">OnClosedList</a></td></tr>
+<tr class="memitem:a34dff0bdd63f8310583fef8ca72ee31d" id="r_a34dff0bdd63f8310583fef8ca72ee31d"><td class="memItemLeft" align="right" valign="top"><a id="a34dff0bdd63f8310583fef8ca72ee31d" name="a34dff0bdd63f8310583fef8ca72ee31d"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>Generation</b></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Holds necessary A* per voxel data. </p>
@@ -147,6 +152,21 @@ FNavVoxels </dd></dl>
       </table>
 </div><div class="memdoc">
 <p>Heuristic cost of traveling to this voxel (Euclidian distance) </p>
+
+</div>
+</div>
+<a id="a3685b3bea3d2bf2131122a4384cdbcec" name="a3685b3bea3d2bf2131122a4384cdbcec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3685b3bea3d2bf2131122a4384cdbcec">&#9670;&#160;</a></span>HasParent</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FPathVoxel::HasParent</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>If this voxel has a parent or not </p>
 
 </div>
 </div>

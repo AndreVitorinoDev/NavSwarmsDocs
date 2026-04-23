@@ -1,7 +1,5 @@
 var searchData=
 [
-  ['zwj_20finds_20the_20first_20anavswarmsmanager_20in_20the_20current_20level_0',['&lt;blockquote class=&quot;doxtable&quot;&gt;
-&lt;p&gt;Finds the first ANavSwarmsManager in the current level&lt;/p&gt;
-&lt;/blockquote&gt;
-',['../md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md5',1,'']]]
+  ['to_20actor_20node_0',['Start Pathfind To Actor Node',['../md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md15',1,'']]],
+  ['to_20location_20node_1',['Start Pathfind To Location Node',['../md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md17',1,'']]]
 ];

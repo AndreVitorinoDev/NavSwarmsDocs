@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -104,12 +104,10 @@ $(function(){initNavTree('class_f_nav_swarms_runnable.html','','class_f_nav_swar
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:af9fa240b5e8fc084f66a464c82e9d214" id="r_af9fa240b5e8fc084f66a464c82e9d214"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af9fa240b5e8fc084f66a464c82e9d214">FNavSwarmsRunnable</a> (<a class="el" href="struct_f_path_parameters.html">FPathParameters</a> PathParameters, <a class="el" href="class_a_nav_swarms_manager.html">ANavSwarmsManager</a> *NavManager, int32 OwnerID, const bool bIsPersistent=false, float DelayBetweenSearches=0)</td></tr>
-<tr class="memitem:acc568a27905ede3d9a650e14fac2f669" id="r_acc568a27905ede3d9a650e14fac2f669"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc568a27905ede3d9a650e14fac2f669">Init</a> () override</td></tr>
 <tr class="memitem:a55a54be7da809a812331e07712f0859d" id="r_a55a54be7da809a812331e07712f0859d"><td class="memItemLeft" align="right" valign="top">virtual uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55a54be7da809a812331e07712f0859d">Run</a> () override</td></tr>
 <tr class="memitem:ab24e631d024f191c2fd1e652cf1f4c55" id="r_ab24e631d024f191c2fd1e652cf1f4c55"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab24e631d024f191c2fd1e652cf1f4c55">Stop</a> () override</td></tr>
 <tr class="memitem:aa383dba96a2b6cc85a80f3bd259c1c36" id="r_aa383dba96a2b6cc85a80f3bd259c1c36"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa383dba96a2b6cc85a80f3bd259c1c36">Kill</a> ()</td></tr>
-<tr class="memitem:aabb5c126fc84dc5cd2a223496d51a43f" id="r_aabb5c126fc84dc5cd2a223496d51a43f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aabb5c126fc84dc5cd2a223496d51a43f">IsFinished</a> () const</td></tr>
-<tr class="memitem:ab6b416cca2d3055500b4dd8b0d46d043" id="r_ab6b416cca2d3055500b4dd8b0d46d043"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6b416cca2d3055500b4dd8b0d46d043">UpdateParameters</a> (const <a class="el" href="struct_f_path_parameters.html">FPathParameters</a> &amp;NewPathParameters)</td></tr>
+<tr class="memitem:a59beda2cc88476ce72c128e061be0caa" id="r_a59beda2cc88476ce72c128e061be0caa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59beda2cc88476ce72c128e061be0caa">UpdateParameters</a> (const FVector &amp;StartPosition, const FVector &amp;EndPosition)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Thread class for processing pathfinding queries. </p>
@@ -169,58 +167,6 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="acc568a27905ede3d9a650e14fac2f669" name="acc568a27905ede3d9a650e14fac2f669"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acc568a27905ede3d9a650e14fac2f669">&#9670;&#160;</a></span>Init()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool FNavSwarmsRunnable::Init </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>(called by the thread runner) </p><dl class="section return"><dt>Returns</dt><dd>Status boolean </dd></dl>
-
-</div>
-</div>
-<a id="aabb5c126fc84dc5cd2a223496d51a43f" name="aabb5c126fc84dc5cd2a223496d51a43f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aabb5c126fc84dc5cd2a223496d51a43f">&#9670;&#160;</a></span>IsFinished()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool FNavSwarmsRunnable::IsFinished </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>Checks if the thread has finished. </p><dl class="section return"><dt>Returns</dt><dd>true if the thread finished, false otherwise </dd></dl>
-
-</div>
-</div>
 <a id="aa383dba96a2b6cc85a80f3bd259c1c36" name="aa383dba96a2b6cc85a80f3bd259c1c36"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa383dba96a2b6cc85a80f3bd259c1c36">&#9670;&#160;</a></span>Kill()</h2>
 
@@ -291,8 +237,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ab6b416cca2d3055500b4dd8b0d46d043" name="ab6b416cca2d3055500b4dd8b0d46d043"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab6b416cca2d3055500b4dd8b0d46d043">&#9670;&#160;</a></span>UpdateParameters()</h2>
+<a id="a59beda2cc88476ce72c128e061be0caa" name="a59beda2cc88476ce72c128e061be0caa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59beda2cc88476ce72c128e061be0caa">&#9670;&#160;</a></span>UpdateParameters()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -300,15 +246,20 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void FNavSwarmsRunnable::UpdateParameters </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="struct_f_path_parameters.html">FPathParameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>NewPathParameters</em></span></td><td>)</td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>StartPosition</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>EndPosition</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Updates the pathfinding parameters, useful for changing the start and end positions </p><dl class="section remark"><dt>Remarks</dt><dd>Note that these parameters will only take effect on the next run. Updating the parameters on a One-Shot thread does nothing. </dd></dl>
+<p>Updates the pathfinding start and end points </p><dl class="section remark"><dt>Remarks</dt><dd>Note that these parameters will only take effect on the next run. Updating the parameters on a One-Shot thread does nothing. </dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">NewPathParameters</td><td>New parameters for the pathfinding </td></tr>
+    <tr><td class="paramname">StartPosition</td><td>new start position </td></tr>
+    <tr><td class="paramname">EndPosition</td><td>new end position </td></tr>
   </table>
   </dd>
 </dl>

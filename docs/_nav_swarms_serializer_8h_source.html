@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -95,24 +95,26 @@ $(function(){initNavTree('_nav_swarms_serializer_8h_source.html','',''); });
   <div class="headertitle"><div class="title">NavSwarmsSerializer.h</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &quot;Voxels/NavVoxel.h&quot;</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span></div>
-<div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="class_f_nav_swarms_serializer.html">   12</a></span><span class="keyword">class </span>NAVSWARMS_API <a class="code hl_class" href="class_f_nav_swarms_serializer.html">FNavSwarmsSerializer</a></div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>{</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_f_nav_swarms_serializer.html#acda26f2e7702887ac13bf5684cc6af72">SaveToFile</a>(TArray&lt;FNavVoxel&gt;&amp; NavVoxels, <span class="keyword">const</span> FString&amp; Name);</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keyword">static</span> TArray&lt;FNavVoxel&gt; <a class="code hl_function" href="class_f_nav_swarms_serializer.html#a39e9bf7bfcfa5ee755583196243dc26a">LoadFromFile</a>(<span class="keyword">const</span> FString&amp; Name);</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_f_nav_swarms_serializer.html#aa4e2f7b6f2e1dc991047ab47a0823687">RenameFile</a>(<span class="keyword">const</span> FString&amp; Path, <span class="keyword">const</span> FString&amp; NewName);</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="class_f_nav_swarms_serializer.html#a4e9c3d4abea0410a093aed774235dd61">   39</a></span>    <span class="keyword">static</span> FString <a class="code hl_function" href="class_f_nav_swarms_serializer.html#a4e9c3d4abea0410a093aed774235dd61">GetFilePath</a>(<span class="keyword">const</span> FString&amp; Name) {<span class="keywordflow">return</span> FPaths::ProjectContentDir() / (Name + <span class="stringliteral">&quot;.vox&quot;</span>);}</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>};</div>
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">// Copyright (c) 2025 André Vitorino. All rights reserved.</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;Voxels/NavVoxel.h&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span></div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="class_f_nav_swarms_serializer.html">   14</a></span><span class="keyword">class </span>NAVSWARMS_API <a class="code hl_class" href="class_f_nav_swarms_serializer.html">FNavSwarmsSerializer</a></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>{</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_f_nav_swarms_serializer.html#acda26f2e7702887ac13bf5684cc6af72">SaveToFile</a>(TArray&lt;FNavVoxel&gt;&amp; NavVoxels, <span class="keyword">const</span> FString&amp; Name);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_f_nav_swarms_serializer.html#acc5c0b50981a8c8472ed09043c01312c">LoadFromFile</a>(<span class="keyword">const</span> FString&amp; Name, TArray&lt;FNavVoxel&gt;&amp; NavVoxels);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_f_nav_swarms_serializer.html#aa4e2f7b6f2e1dc991047ab47a0823687">RenameFile</a>(<span class="keyword">const</span> FString&amp; Path, <span class="keyword">const</span> FString&amp; NewName);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="class_f_nav_swarms_serializer.html#a4e9c3d4abea0410a093aed774235dd61">   41</a></span>    <span class="keyword">static</span> FString <a class="code hl_function" href="class_f_nav_swarms_serializer.html#a4e9c3d4abea0410a093aed774235dd61">GetFilePath</a>(<span class="keyword">const</span> FString&amp; Name) { <span class="keywordflow">return</span> FPaths::ProjectContentDir() / <span class="stringliteral">&quot;VoxelBinaryData&quot;</span> / (Name + <span class="stringliteral">&quot;.vox&quot;</span>); }</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>};</div>
 </div>
-<div class="ttc" id="aclass_f_nav_swarms_serializer_html"><div class="ttname"><a href="class_f_nav_swarms_serializer.html">FNavSwarmsSerializer</a></div><div class="ttdoc">Saves the grid data into a .vox file.</div><div class="ttdef"><b>Definition</b> NavSwarmsSerializer.h:13</div></div>
-<div class="ttc" id="aclass_f_nav_swarms_serializer_html_a39e9bf7bfcfa5ee755583196243dc26a"><div class="ttname"><a href="class_f_nav_swarms_serializer.html#a39e9bf7bfcfa5ee755583196243dc26a">FNavSwarmsSerializer::LoadFromFile</a></div><div class="ttdeci">static TArray&lt; FNavVoxel &gt; LoadFromFile(const FString &amp;Name)</div><div class="ttdef"><b>Definition</b> NavSwarmsSerializer.cpp:21</div></div>
-<div class="ttc" id="aclass_f_nav_swarms_serializer_html_a4e9c3d4abea0410a093aed774235dd61"><div class="ttname"><a href="class_f_nav_swarms_serializer.html#a4e9c3d4abea0410a093aed774235dd61">FNavSwarmsSerializer::GetFilePath</a></div><div class="ttdeci">static FString GetFilePath(const FString &amp;Name)</div><div class="ttdef"><b>Definition</b> NavSwarmsSerializer.h:39</div></div>
-<div class="ttc" id="aclass_f_nav_swarms_serializer_html_aa4e2f7b6f2e1dc991047ab47a0823687"><div class="ttname"><a href="class_f_nav_swarms_serializer.html#aa4e2f7b6f2e1dc991047ab47a0823687">FNavSwarmsSerializer::RenameFile</a></div><div class="ttdeci">static bool RenameFile(const FString &amp;Path, const FString &amp;NewName)</div><div class="ttdef"><b>Definition</b> NavSwarmsSerializer.cpp:40</div></div>
-<div class="ttc" id="aclass_f_nav_swarms_serializer_html_acda26f2e7702887ac13bf5684cc6af72"><div class="ttname"><a href="class_f_nav_swarms_serializer.html#acda26f2e7702887ac13bf5684cc6af72">FNavSwarmsSerializer::SaveToFile</a></div><div class="ttdeci">static void SaveToFile(TArray&lt; FNavVoxel &gt; &amp;NavVoxels, const FString &amp;Name)</div><div class="ttdef"><b>Definition</b> NavSwarmsSerializer.cpp:6</div></div>
+<div class="ttc" id="aclass_f_nav_swarms_serializer_html"><div class="ttname"><a href="class_f_nav_swarms_serializer.html">FNavSwarmsSerializer</a></div><div class="ttdoc">Saves the grid data into a .vox file.</div><div class="ttdef"><b>Definition</b> NavSwarmsSerializer.h:15</div></div>
+<div class="ttc" id="aclass_f_nav_swarms_serializer_html_a4e9c3d4abea0410a093aed774235dd61"><div class="ttname"><a href="class_f_nav_swarms_serializer.html#a4e9c3d4abea0410a093aed774235dd61">FNavSwarmsSerializer::GetFilePath</a></div><div class="ttdeci">static FString GetFilePath(const FString &amp;Name)</div><div class="ttdef"><b>Definition</b> NavSwarmsSerializer.h:41</div></div>
+<div class="ttc" id="aclass_f_nav_swarms_serializer_html_aa4e2f7b6f2e1dc991047ab47a0823687"><div class="ttname"><a href="class_f_nav_swarms_serializer.html#aa4e2f7b6f2e1dc991047ab47a0823687">FNavSwarmsSerializer::RenameFile</a></div><div class="ttdeci">static bool RenameFile(const FString &amp;Path, const FString &amp;NewName)</div><div class="ttdef"><b>Definition</b> NavSwarmsSerializer.cpp:45</div></div>
+<div class="ttc" id="aclass_f_nav_swarms_serializer_html_acc5c0b50981a8c8472ed09043c01312c"><div class="ttname"><a href="class_f_nav_swarms_serializer.html#acc5c0b50981a8c8472ed09043c01312c">FNavSwarmsSerializer::LoadFromFile</a></div><div class="ttdeci">static void LoadFromFile(const FString &amp;Name, TArray&lt; FNavVoxel &gt; &amp;NavVoxels)</div><div class="ttdef"><b>Definition</b> NavSwarmsSerializer.cpp:28</div></div>
+<div class="ttc" id="aclass_f_nav_swarms_serializer_html_acda26f2e7702887ac13bf5684cc6af72"><div class="ttname"><a href="class_f_nav_swarms_serializer.html#acda26f2e7702887ac13bf5684cc6af72">FNavSwarmsSerializer::SaveToFile</a></div><div class="ttdeci">static void SaveToFile(TArray&lt; FNavVoxel &gt; &amp;NavVoxels, const FString &amp;Name)</div><div class="ttdef"><b>Definition</b> NavSwarmsSerializer.cpp:10</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

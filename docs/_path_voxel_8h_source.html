@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;1.0.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
@@ -95,31 +95,40 @@ $(function(){initNavTree('_path_voxel_8h_source.html','',''); });
   <div class="headertitle"><div class="title">PathVoxel.h</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span></div>
-<div class="foldopen" id="foldopen00013" data-start="{" data-end="};">
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="struct_f_path_voxel.html">   13</a></span><span class="keyword">struct </span>NAVSWARMS_API FPathVoxel</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>{</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="struct_f_path_voxel.html#a117b2c6b7a6db87a42fbe40da39586fb">   18</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="struct_f_path_voxel.html#a117b2c6b7a6db87a42fbe40da39586fb">G_Cost</a>;</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="struct_f_path_voxel.html#ab1a05ecc5c52a3e553b53725744af67b">   22</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="struct_f_path_voxel.html#ab1a05ecc5c52a3e553b53725744af67b">H_Cost</a>;</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="struct_f_path_voxel.html#a385acdcdf2026e5333604e3ed486be7f">   26</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_f_path_voxel.html#a385acdcdf2026e5333604e3ed486be7f">ParentIndex</a>;</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="struct_f_path_voxel.html#ab692bf52fe36da046444c78bb51be4cf">   30</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="struct_f_path_voxel.html#ab692bf52fe36da046444c78bb51be4cf">OnClosedList</a>;</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    FPathVoxel()</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    {</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <a class="code hl_variable" href="struct_f_path_voxel.html#a117b2c6b7a6db87a42fbe40da39586fb">G_Cost</a> = 0;</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <a class="code hl_variable" href="struct_f_path_voxel.html#ab1a05ecc5c52a3e553b53725744af67b">H_Cost</a> = 0;</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <a class="code hl_variable" href="struct_f_path_voxel.html#a385acdcdf2026e5333604e3ed486be7f">ParentIndex</a> = -1;</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        <a class="code hl_variable" href="struct_f_path_voxel.html#ab692bf52fe36da046444c78bb51be4cf">OnClosedList</a> = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    }</div>
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">// Copyright (c) 2025 André Vitorino. All rights reserved.</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span></div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="struct_f_path_voxel.html">   15</a></span><span class="keyword">struct </span>NAVSWARMS_API <a class="code hl_struct" href="struct_f_path_voxel.html">FPathVoxel</a></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>{</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="struct_f_path_voxel.html#a117b2c6b7a6db87a42fbe40da39586fb">   20</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="struct_f_path_voxel.html#a117b2c6b7a6db87a42fbe40da39586fb">G_Cost</a>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="struct_f_path_voxel.html#ab1a05ecc5c52a3e553b53725744af67b">   24</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="struct_f_path_voxel.html#ab1a05ecc5c52a3e553b53725744af67b">H_Cost</a>;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="struct_f_path_voxel.html#a385acdcdf2026e5333604e3ed486be7f">   28</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_f_path_voxel.html#a385acdcdf2026e5333604e3ed486be7f">ParentIndex</a>;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="struct_f_path_voxel.html#a3685b3bea3d2bf2131122a4384cdbcec">   32</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="struct_f_path_voxel.html#a3685b3bea3d2bf2131122a4384cdbcec">HasParent</a>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="struct_f_path_voxel.html#ab692bf52fe36da046444c78bb51be4cf">   36</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="struct_f_path_voxel.html#ab692bf52fe36da046444c78bb51be4cf">OnClosedList</a>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordtype">int</span> Generation;</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    FORCEINLINE <span class="keywordtype">float</span> GetCost()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> G_Cost + H_Cost; }</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>};</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    FORCEINLINE <span class="keywordtype">float</span> GetCost()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="struct_f_path_voxel.html#a117b2c6b7a6db87a42fbe40da39586fb">G_Cost</a> + <a class="code hl_variable" href="struct_f_path_voxel.html#ab1a05ecc5c52a3e553b53725744af67b">H_Cost</a>; }</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordtype">void</span> Reset(<span class="keyword">const</span> <span class="keywordtype">int</span> CurrentGen)</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    {</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        this-&gt;G_Cost = 0;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        this-&gt;H_Cost = 0;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        this-&gt;ParentIndex = 0;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        this-&gt;HasParent = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        this-&gt;OnClosedList = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        this-&gt;Generation = CurrentGen;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    }</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>};</div>
 </div>
-<div class="ttc" id="astruct_f_path_voxel_html_a117b2c6b7a6db87a42fbe40da39586fb"><div class="ttname"><a href="struct_f_path_voxel.html#a117b2c6b7a6db87a42fbe40da39586fb">FPathVoxel::G_Cost</a></div><div class="ttdeci">float G_Cost</div><div class="ttdef"><b>Definition</b> PathVoxel.h:18</div></div>
-<div class="ttc" id="astruct_f_path_voxel_html_a385acdcdf2026e5333604e3ed486be7f"><div class="ttname"><a href="struct_f_path_voxel.html#a385acdcdf2026e5333604e3ed486be7f">FPathVoxel::ParentIndex</a></div><div class="ttdeci">int ParentIndex</div><div class="ttdef"><b>Definition</b> PathVoxel.h:26</div></div>
-<div class="ttc" id="astruct_f_path_voxel_html_ab1a05ecc5c52a3e553b53725744af67b"><div class="ttname"><a href="struct_f_path_voxel.html#ab1a05ecc5c52a3e553b53725744af67b">FPathVoxel::H_Cost</a></div><div class="ttdeci">float H_Cost</div><div class="ttdef"><b>Definition</b> PathVoxel.h:22</div></div>
-<div class="ttc" id="astruct_f_path_voxel_html_ab692bf52fe36da046444c78bb51be4cf"><div class="ttname"><a href="struct_f_path_voxel.html#ab692bf52fe36da046444c78bb51be4cf">FPathVoxel::OnClosedList</a></div><div class="ttdeci">bool OnClosedList</div><div class="ttdef"><b>Definition</b> PathVoxel.h:30</div></div>
+<div class="ttc" id="astruct_f_path_voxel_html"><div class="ttname"><a href="struct_f_path_voxel.html">FPathVoxel</a></div><div class="ttdoc">Holds necessary A* per voxel data.</div><div class="ttdef"><b>Definition</b> PathVoxel.h:16</div></div>
+<div class="ttc" id="astruct_f_path_voxel_html_a117b2c6b7a6db87a42fbe40da39586fb"><div class="ttname"><a href="struct_f_path_voxel.html#a117b2c6b7a6db87a42fbe40da39586fb">FPathVoxel::G_Cost</a></div><div class="ttdeci">float G_Cost</div><div class="ttdef"><b>Definition</b> PathVoxel.h:20</div></div>
+<div class="ttc" id="astruct_f_path_voxel_html_a3685b3bea3d2bf2131122a4384cdbcec"><div class="ttname"><a href="struct_f_path_voxel.html#a3685b3bea3d2bf2131122a4384cdbcec">FPathVoxel::HasParent</a></div><div class="ttdeci">bool HasParent</div><div class="ttdef"><b>Definition</b> PathVoxel.h:32</div></div>
+<div class="ttc" id="astruct_f_path_voxel_html_a385acdcdf2026e5333604e3ed486be7f"><div class="ttname"><a href="struct_f_path_voxel.html#a385acdcdf2026e5333604e3ed486be7f">FPathVoxel::ParentIndex</a></div><div class="ttdeci">int ParentIndex</div><div class="ttdef"><b>Definition</b> PathVoxel.h:28</div></div>
+<div class="ttc" id="astruct_f_path_voxel_html_ab1a05ecc5c52a3e553b53725744af67b"><div class="ttname"><a href="struct_f_path_voxel.html#ab1a05ecc5c52a3e553b53725744af67b">FPathVoxel::H_Cost</a></div><div class="ttdeci">float H_Cost</div><div class="ttdef"><b>Definition</b> PathVoxel.h:24</div></div>
+<div class="ttc" id="astruct_f_path_voxel_html_ab692bf52fe36da046444c78bb51be4cf"><div class="ttname"><a href="struct_f_path_voxel.html#ab692bf52fe36da046444c78bb51be4cf">FPathVoxel::OnClosedList</a></div><div class="ttdeci">bool OnClosedList</div><div class="ttdef"><b>Definition</b> PathVoxel.h:36</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->
