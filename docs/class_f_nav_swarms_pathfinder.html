@@ -8,6 +8,7 @@
 <title>NavSwarms: FNavSwarmsPathfinder Class Reference</title>
 <link rel="icon" href="Icon128.png" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript">var page_layout=1;</script>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -18,10 +19,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
 <script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="CustomStyling.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<div id="side-nav" class="ui-resizable side-nav-resizable"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
 <table cellspacing="0" cellpadding="0">
@@ -29,11 +35,23 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.16</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
  </tr>
+   <tr><td colspan="2">        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Search" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td></tr>
  </tbody>
 </table>
 </div>
@@ -45,17 +63,7 @@ var searchBox = new SearchBox("searchBox", "search/",'.html');
 <script type="text/javascript">
 $(function() { codefold.init(); });
 </script>
-<script type="text/javascript" src="menudata.js"></script>
-<script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Search',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
 </div><!-- top -->
-<div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
     <div id="nav-tree-contents">
       <div id="nav-sync" class="sync"></div>
@@ -92,6 +100,9 @@ $(function(){initNavTree('class_f_nav_swarms_pathfinder.html','','class_f_nav_sw
 </div>
 
 <div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="class_f_nav_swarms_pathfinder-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">FNavSwarmsPathfinder Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -103,31 +114,35 @@ $(function(){initNavTree('class_f_nav_swarms_pathfinder.html','','class_f_nav_sw
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a4cc437952c166072b91524f176de8a16" id="r_a4cc437952c166072b91524f176de8a16"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4cc437952c166072b91524f176de8a16">FNavSwarmsPathfinder</a> (<a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> *NavDataAsset, TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt; &amp;NavVoxels)</td></tr>
-<tr class="memitem:a775bfdf7d8bbacfe0c71623b1e7ab676" id="r_a775bfdf7d8bbacfe0c71623b1e7ab676"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a775bfdf7d8bbacfe0c71623b1e7ab676">FindPath</a> (<a class="el" href="struct_f_path_parameters.html">FPathParameters</a> &amp;PathParameters, const bool &amp;StopTask, TArray&lt; FVector &gt; &amp;ResultPath, int Generation, FBinaryHeap&lt; float &gt; &amp;Heap)</td></tr>
+<tr class="memitem:a649bd35727d2b279d8028d220187e2d4" id="r_a649bd35727d2b279d8028d220187e2d4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a649bd35727d2b279d8028d220187e2d4">FNavSwarmsPathfinder</a> (<a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> *NavDataAsset)</td></tr>
+<tr class="memitem:acc73d74d9a39625fd5d1d1cd12633133" id="r_acc73d74d9a39625fd5d1d1cd12633133"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc73d74d9a39625fd5d1d1cd12633133">FindPath</a> (<a class="el" href="struct_f_path_parameters.html">FPathParameters</a> &amp;PathParameters, const bool &amp;StopTask, TArray&lt; FVector &gt; &amp;ResultPath, int Generation, FBinaryHeap&lt; float &gt; &amp;Heap) const</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Custom A* pathfinding implementation for Nav Swarms plugin. </p>
 <p>Often used by to find paths on a separate thread.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="class_f_nav_swarms_runnable.html" title="Thread class for processing pathfinding queries.">FNavSwarmsRunnable</a> </dd></dl>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a4cc437952c166072b91524f176de8a16" name="a4cc437952c166072b91524f176de8a16"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4cc437952c166072b91524f176de8a16">&#9670;&#160;</a></span>FNavSwarmsPathfinder()</h2>
+<a id="a649bd35727d2b279d8028d220187e2d4" name="a649bd35727d2b279d8028d220187e2d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a649bd35727d2b279d8028d220187e2d4">&#9670;&#160;</a></span>FNavSwarmsPathfinder()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">FNavSwarmsPathfinder::FNavSwarmsPathfinder </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> *</td>          <td class="paramname"><span class="paramname"><em>NavDataAsset</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> *</td>          <td class="paramname"><span class="paramname"><em>NavDataAsset</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>NavVoxels</em></span>&#160;)</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 <p>Internally stores the given NavSwarmsDataAsset and the NavVoxels array for later use </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -136,18 +151,12 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section see"><dt>See also</dt><dd>NavSwarmsDataAsset </dd></dl>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">NavVoxels</td><td>Grid of voxels to process the pathfinding on </td></tr>
-  </table>
-  </dd>
-</dl>
 
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a775bfdf7d8bbacfe0c71623b1e7ab676" name="a775bfdf7d8bbacfe0c71623b1e7ab676"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a775bfdf7d8bbacfe0c71623b1e7ab676">&#9670;&#160;</a></span>FindPath()</h2>
+<a id="acc73d74d9a39625fd5d1d1cd12633133" name="acc73d74d9a39625fd5d1d1cd12633133"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc73d74d9a39625fd5d1d1cd12633133">&#9670;&#160;</a></span>FindPath()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -175,7 +184,7 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">FBinaryHeap&lt; float &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>Heap</em></span>&#160;)</td>
+          <td class="paramtype">FBinaryHeap&lt; float &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>Heap</em></span>&#160;) const</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -195,13 +204,6 @@ Public Member Functions</h2></td></tr>
 </div>
 </div><!-- contents -->
 </div><!-- doc-content -->
-<div id="page-nav" class="page-nav-panel">
-<div id="page-nav-resize-handle"></div>
-<div id="page-nav-tree">
-<div id="page-nav-contents">
-</div><!-- page-nav-contents -->
-</div><!-- page-nav-tree -->
-</div><!-- page-nav -->
 </div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->

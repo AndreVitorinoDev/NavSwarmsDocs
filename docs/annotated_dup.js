@@ -5,7 +5,6 @@ var annotated_dup =
     [ "FNavSwarmsModule", "class_f_nav_swarms_module.html", "class_f_nav_swarms_module" ],
     [ "FNavSwarmsPathfinder", "class_f_nav_swarms_pathfinder.html", "class_f_nav_swarms_pathfinder" ],
     [ "FNavSwarmsRunnable", "class_f_nav_swarms_runnable.html", "class_f_nav_swarms_runnable" ],
-    [ "FNavSwarmsSerializer", "class_f_nav_swarms_serializer.html", null ],
     [ "FNavTaskData", "struct_f_nav_task_data.html", "struct_f_nav_task_data" ],
     [ "FNavVoxel", "struct_f_nav_voxel.html", "struct_f_nav_voxel" ],
     [ "FPathParameters", "struct_f_path_parameters.html", "struct_f_path_parameters" ],

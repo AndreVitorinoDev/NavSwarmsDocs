@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['on_20actor_20node_0',['Stop Pathfinding on Actor Node',['../md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md19',1,'']]],
-  ['optimization_1',['Optimization',['../md__extra_documentation_2_change_log.html#autotoc_md31',1,'']]]
+  ['on_20actor_20node_0',['Stop Pathfinding on Actor Node',['../blueprint_api.html#stopPathfindingonActor',1,'']]],
+  ['optimization_1',['Optimization',['../changelog.html#b_1_1_16_optimizations',1,'Optimization'],['../changelog.html#b_1_1_0_optimizations',1,'Optimization']]]
 ];

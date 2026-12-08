@@ -3,7 +3,7 @@ var searchData=
   ['unavswarmsdataasset_0',['UNavSwarmsDataAsset',['../class_u_nav_swarms_data_asset.html',1,'']]],
   ['unavswarmsfunctionlibrary_1',['UNavSwarmsFunctionLibrary',['../class_u_nav_swarms_function_library.html',1,'']]],
   ['unavswarmssettings_2',['UNavSwarmsSettings',['../class_u_nav_swarms_settings.html',1,'']]],
-  ['update_20path_20parameters_20node_3',['Update Path Parameters Node',['../md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md27',1,'']]],
+  ['update_20path_20parameters_20node_3',['Update Path Parameters Node',['../blueprint_api.html#updatePathParameters',1,'']]],
   ['updateparameters_4',['UpdateParameters',['../class_f_nav_swarms_runnable.html#a59beda2cc88476ce72c128e061be0caa',1,'FNavSwarmsRunnable::UpdateParameters()'],['../struct_f_nav_task_data.html#ad63f5dd8cd803e14980d67dbc8e78cd6',1,'FNavTaskData::UpdateParameters()']]],
   ['updatepathparameterswithactor_5',['UpdatePathParametersWithActor',['../class_u_nav_swarms_function_library.html#a36ae2a81d29d8e95f3acec0ffa2b2b52',1,'UNavSwarmsFunctionLibrary']]],
   ['updatepathparameterswithactorwithspecificmanager_6',['UpdatePathParametersWithActorWithSpecificManager',['../class_u_nav_swarms_function_library.html#ad2a3b9ca007a8e50024efd5f1e2c7672',1,'UNavSwarmsFunctionLibrary']]],

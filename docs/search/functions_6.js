@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['loadfromfile_0',['LoadFromFile',['../class_f_nav_swarms_serializer.html#acc5c0b50981a8c8472ed09043c01312c',1,'FNavSwarmsSerializer']]]
+  ['loadasset_0',['LoadAsset',['../class_u_nav_swarms_data_asset.html#a5c32ab3f47ebccef6c4da953295eea4e',1,'UNavSwarmsDataAsset']]]
 ];

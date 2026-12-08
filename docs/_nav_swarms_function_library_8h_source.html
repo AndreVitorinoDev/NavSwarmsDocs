@@ -8,6 +8,7 @@
 <title>NavSwarms: C:/Users/andre/Documents/Unreal Projects/AndreAINavigation/Plugins/NavSwarms/Source/NavSwarms/Public/NavSwarmsFunctionLibrary.h Source File</title>
 <link rel="icon" href="Icon128.png" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript">var page_layout=1;</script>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -18,10 +19,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
 <script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="CustomStyling.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<div id="side-nav" class="ui-resizable side-nav-resizable"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
 <table cellspacing="0" cellpadding="0">
@@ -29,11 +35,23 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.16</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
  </tr>
+   <tr><td colspan="2">        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Search" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td></tr>
  </tbody>
 </table>
 </div>
@@ -45,17 +63,7 @@ var searchBox = new SearchBox("searchBox", "search/",'.html');
 <script type="text/javascript">
 $(function() { codefold.init(); });
 </script>
-<script type="text/javascript" src="menudata.js"></script>
-<script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Search',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
 </div><!-- top -->
-<div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
     <div id="nav-tree-contents">
       <div id="nav-sync" class="sync"></div>
@@ -164,29 +172,29 @@ $(function(){initNavTree('_nav_swarms_function_library_8h_source.html','',''); }
 <div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>    <span class="keyword">static</span> FVector <a class="code hl_function" href="class_u_nav_swarms_function_library.html#ad7b40a8b6d6defeb58a36b9d5d0c06da">GetRandomLocationInsideSphere</a>(AActor* OwningActor, <span class="keyword">const</span> FVector&amp; InitialLocation, <span class="keywordtype">float</span> Radius);</div>
 <div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>};</div>
 </div>
-<div class="ttc" id="aclass_a_nav_swarms_manager_html"><div class="ttname"><a href="class_a_nav_swarms_manager.html">ANavSwarmsManager</a></div><div class="ttdoc">Entry point for all navigation logic.</div><div class="ttdef"><b>Definition</b> NavSwarmsManager.h:21</div></div>
+<div class="ttc" id="aclass_a_nav_swarms_manager_html"><div class="ttname"><a href="class_a_nav_swarms_manager.html">ANavSwarmsManager</a></div><div class="ttdoc">Entry point for all navigation logic.</div><div class="ttdef"><b>Definition</b> NavSwarmsManager.h:20</div></div>
 <div class="ttc" id="aclass_u_nav_swarms_function_library_html"><div class="ttname"><a href="class_u_nav_swarms_function_library.html">UNavSwarmsFunctionLibrary</a></div><div class="ttdoc">Blueprint helper class.</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.h:17</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_function_library_html_a11906a22c00295c6689df567afe48203"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a11906a22c00295c6689df567afe48203">UNavSwarmsFunctionLibrary::StartPathfindToLocation</a></div><div class="ttdeci">static void StartPathfindToLocation(AActor *OwningActor, const FVector &amp;Target)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:102</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_function_library_html_a11906a22c00295c6689df567afe48203"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a11906a22c00295c6689df567afe48203">UNavSwarmsFunctionLibrary::StartPathfindToLocation</a></div><div class="ttdeci">static void StartPathfindToLocation(AActor *OwningActor, const FVector &amp;Target)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:101</div></div>
 <div class="ttc" id="aclass_u_nav_swarms_function_library_html_a1d89ab6908cd92faf39c66e83858c67e"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a1d89ab6908cd92faf39c66e83858c67e">UNavSwarmsFunctionLibrary::GetHeadingVectorAtDistanceWithSpecificManager</a></div><div class="ttdeci">static FVector GetHeadingVectorAtDistanceWithSpecificManager(ANavSwarmsManager *Manager, AActor *OwningActor, const float Distance, const float ScaleFactor)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:57</div></div>
 <div class="ttc" id="aclass_u_nav_swarms_function_library_html_a1ee067f7ed2e4ff3112b7d7444db0c4e"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a1ee067f7ed2e4ff3112b7d7444db0c4e">UNavSwarmsFunctionLibrary::StartPathfindToLocationWithSpecificManager</a></div><div class="ttdeci">static void StartPathfindToLocationWithSpecificManager(ANavSwarmsManager *Manager, AActor *OwningActor, const FVector &amp;Target)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:30</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_function_library_html_a202cc9163bde2761906f21ad96d1c22a"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a202cc9163bde2761906f21ad96d1c22a">UNavSwarmsFunctionLibrary::StartPathfindToActor</a></div><div class="ttdeci">static void StartPathfindToActor(AActor *OwningActor, const AActor *Target, bool Persistent, float DelayBetweenSearches)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:95</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_function_library_html_a202cc9163bde2761906f21ad96d1c22a"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a202cc9163bde2761906f21ad96d1c22a">UNavSwarmsFunctionLibrary::StartPathfindToActor</a></div><div class="ttdeci">static void StartPathfindToActor(AActor *OwningActor, const AActor *Target, bool Persistent, float DelayBetweenSearches)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:94</div></div>
 <div class="ttc" id="aclass_u_nav_swarms_function_library_html_a2ac6b5d65a9c9556e85fed9735584e37"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a2ac6b5d65a9c9556e85fed9735584e37">UNavSwarmsFunctionLibrary::GetNavManager</a></div><div class="ttdeci">static ANavSwarmsManager * GetNavManager(UObject *WorldContextObject)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:7</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_function_library_html_a36ae2a81d29d8e95f3acec0ffa2b2b52"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a36ae2a81d29d8e95f3acec0ffa2b2b52">UNavSwarmsFunctionLibrary::UpdatePathParametersWithActor</a></div><div class="ttdeci">static void UpdatePathParametersWithActor(AActor *OwningActor, const AActor *Target)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:129</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_function_library_html_a36ae2a81d29d8e95f3acec0ffa2b2b52"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a36ae2a81d29d8e95f3acec0ffa2b2b52">UNavSwarmsFunctionLibrary::UpdatePathParametersWithActor</a></div><div class="ttdeci">static void UpdatePathParametersWithActor(AActor *OwningActor, const AActor *Target)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:128</div></div>
 <div class="ttc" id="aclass_u_nav_swarms_function_library_html_a5588e2175a94355ab343c902760c3d13"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a5588e2175a94355ab343c902760c3d13">UNavSwarmsFunctionLibrary::GetPathPointAtDistanceWithSpecificManager</a></div><div class="ttdeci">static FVector GetPathPointAtDistanceWithSpecificManager(ANavSwarmsManager *Manager, AActor *OwningActor, const float Distance)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:50</div></div>
 <div class="ttc" id="aclass_u_nav_swarms_function_library_html_a6ab1fbe1015ee711a285fe32ee602f2f"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a6ab1fbe1015ee711a285fe32ee602f2f">UNavSwarmsFunctionLibrary::StopPathfindOnActorWithSpecificManager</a></div><div class="ttdeci">static void StopPathfindOnActorWithSpecificManager(ANavSwarmsManager *Manager, AActor *OwningActor)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:37</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_function_library_html_a85e03a8c47de67ffc4ac62dceedd7142"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a85e03a8c47de67ffc4ac62dceedd7142">UNavSwarmsFunctionLibrary::StopPathfindOnActor</a></div><div class="ttdeci">static void StopPathfindOnActor(AActor *OwningActor)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:107</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_function_library_html_a85e03a8c47de67ffc4ac62dceedd7142"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#a85e03a8c47de67ffc4ac62dceedd7142">UNavSwarmsFunctionLibrary::StopPathfindOnActor</a></div><div class="ttdeci">static void StopPathfindOnActor(AActor *OwningActor)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:106</div></div>
 <div class="ttc" id="aclass_u_nav_swarms_function_library_html_aa6d619aa45db1c77f0514771920cfd88"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#aa6d619aa45db1c77f0514771920cfd88">UNavSwarmsFunctionLibrary::StartPathfindToActorWithSpecificManager</a></div><div class="ttdeci">static void StartPathfindToActorWithSpecificManager(ANavSwarmsManager *Manager, AActor *OwningActor, const AActor *Target, bool Persistent, float DelayBetweenSearches)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:21</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_function_library_html_ab33f5bfe9ffe77d1d18e00a5c585e299"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ab33f5bfe9ffe77d1d18e00a5c585e299">UNavSwarmsFunctionLibrary::GetPathForActor</a></div><div class="ttdeci">static TArray&lt; FVector &gt; GetPathForActor(AActor *OwningActor)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:112</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_function_library_html_ab909e55768200c76ce16f2e8eea0975a"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ab909e55768200c76ce16f2e8eea0975a">UNavSwarmsFunctionLibrary::GetHeadingVectorAtDistance</a></div><div class="ttdeci">static FVector GetHeadingVectorAtDistance(AActor *OwningActor, const float Distance, const float ScaleFactor)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:122</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_function_library_html_ac3e0b6a50876c48c1b7413da4a2d8f4b"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ac3e0b6a50876c48c1b7413da4a2d8f4b">UNavSwarmsFunctionLibrary::UpdatePathParametersWithLocation</a></div><div class="ttdeci">static void UpdatePathParametersWithLocation(AActor *OwningActor, const FVector Target)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:134</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_function_library_html_ac59d4e97daea53ae03314f6eca5a9870"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ac59d4e97daea53ae03314f6eca5a9870">UNavSwarmsFunctionLibrary::GetPathPointAtDistance</a></div><div class="ttdeci">static FVector GetPathPointAtDistance(AActor *OwningActor, const float Distance)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:117</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_function_library_html_ab33f5bfe9ffe77d1d18e00a5c585e299"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ab33f5bfe9ffe77d1d18e00a5c585e299">UNavSwarmsFunctionLibrary::GetPathForActor</a></div><div class="ttdeci">static TArray&lt; FVector &gt; GetPathForActor(AActor *OwningActor)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:111</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_function_library_html_ab909e55768200c76ce16f2e8eea0975a"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ab909e55768200c76ce16f2e8eea0975a">UNavSwarmsFunctionLibrary::GetHeadingVectorAtDistance</a></div><div class="ttdeci">static FVector GetHeadingVectorAtDistance(AActor *OwningActor, const float Distance, const float ScaleFactor)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:121</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_function_library_html_ac3e0b6a50876c48c1b7413da4a2d8f4b"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ac3e0b6a50876c48c1b7413da4a2d8f4b">UNavSwarmsFunctionLibrary::UpdatePathParametersWithLocation</a></div><div class="ttdeci">static void UpdatePathParametersWithLocation(AActor *OwningActor, const FVector Target)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:133</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_function_library_html_ac59d4e97daea53ae03314f6eca5a9870"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ac59d4e97daea53ae03314f6eca5a9870">UNavSwarmsFunctionLibrary::GetPathPointAtDistance</a></div><div class="ttdeci">static FVector GetPathPointAtDistance(AActor *OwningActor, const float Distance)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:116</div></div>
 <div class="ttc" id="aclass_u_nav_swarms_function_library_html_ac5a15270a10c5baf318f1bce9e460054"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ac5a15270a10c5baf318f1bce9e460054">UNavSwarmsFunctionLibrary::GetRandomLocationWithSpecificManager</a></div><div class="ttdeci">static FVector GetRandomLocationWithSpecificManager(ANavSwarmsManager *Manager)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:81</div></div>
 <div class="ttc" id="aclass_u_nav_swarms_function_library_html_ad07802ddba5f6ddd08adabbf4d5719f8"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ad07802ddba5f6ddd08adabbf4d5719f8">UNavSwarmsFunctionLibrary::GetRandomLocationInSphereWithSpecificManager</a></div><div class="ttdeci">static FVector GetRandomLocationInSphereWithSpecificManager(ANavSwarmsManager *Manager, const FVector &amp;InitialLocation, float Radius)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:87</div></div>
 <div class="ttc" id="aclass_u_nav_swarms_function_library_html_ad2a3b9ca007a8e50024efd5f1e2c7672"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ad2a3b9ca007a8e50024efd5f1e2c7672">UNavSwarmsFunctionLibrary::UpdatePathParametersWithActorWithSpecificManager</a></div><div class="ttdeci">static void UpdatePathParametersWithActorWithSpecificManager(ANavSwarmsManager *Manager, AActor *OwningActor, const AActor *Target)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:65</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_function_library_html_ad7b40a8b6d6defeb58a36b9d5d0c06da"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ad7b40a8b6d6defeb58a36b9d5d0c06da">UNavSwarmsFunctionLibrary::GetRandomLocationInsideSphere</a></div><div class="ttdeci">static FVector GetRandomLocationInsideSphere(AActor *OwningActor, const FVector &amp;InitialLocation, float Radius)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:144</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_function_library_html_ad7b40a8b6d6defeb58a36b9d5d0c06da"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ad7b40a8b6d6defeb58a36b9d5d0c06da">UNavSwarmsFunctionLibrary::GetRandomLocationInsideSphere</a></div><div class="ttdeci">static FVector GetRandomLocationInsideSphere(AActor *OwningActor, const FVector &amp;InitialLocation, float Radius)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:143</div></div>
 <div class="ttc" id="aclass_u_nav_swarms_function_library_html_ae35c9ea13d76f1eebb085f06a1d58b93"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#ae35c9ea13d76f1eebb085f06a1d58b93">UNavSwarmsFunctionLibrary::UpdatePathParametersWithLocationWithSpecificManager</a></div><div class="ttdeci">static void UpdatePathParametersWithLocationWithSpecificManager(ANavSwarmsManager *Manager, AActor *OwningActor, const FVector Target)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:73</div></div>
 <div class="ttc" id="aclass_u_nav_swarms_function_library_html_af6bd5e01fcfa00978d32a5984a0f134f"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#af6bd5e01fcfa00978d32a5984a0f134f">UNavSwarmsFunctionLibrary::GetPathForActorWithSpecificManager</a></div><div class="ttdeci">static TArray&lt; FVector &gt; GetPathForActorWithSpecificManager(ANavSwarmsManager *Manager, AActor *OwningActor)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:43</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_function_library_html_aff415b6105719ab2e8c7948766aba73f"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#aff415b6105719ab2e8c7948766aba73f">UNavSwarmsFunctionLibrary::GetRandomLocation</a></div><div class="ttdeci">static FVector GetRandomLocation(AActor *OwningActor)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:139</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_function_library_html_aff415b6105719ab2e8c7948766aba73f"><div class="ttname"><a href="class_u_nav_swarms_function_library.html#aff415b6105719ab2e8c7948766aba73f">UNavSwarmsFunctionLibrary::GetRandomLocation</a></div><div class="ttdeci">static FVector GetRandomLocation(AActor *OwningActor)</div><div class="ttdef"><b>Definition</b> NavSwarmsFunctionLibrary.cpp:138</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

@@ -8,6 +8,7 @@
 <title>NavSwarms: FNavSwarmsDebugger Class Reference</title>
 <link rel="icon" href="Icon128.png" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript">var page_layout=1;</script>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -18,10 +19,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
 <script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="CustomStyling.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<div id="side-nav" class="ui-resizable side-nav-resizable"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
 <table cellspacing="0" cellpadding="0">
@@ -29,11 +35,23 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.16</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
  </tr>
+   <tr><td colspan="2">        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Search" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td></tr>
  </tbody>
 </table>
 </div>
@@ -45,17 +63,7 @@ var searchBox = new SearchBox("searchBox", "search/",'.html');
 <script type="text/javascript">
 $(function() { codefold.init(); });
 </script>
-<script type="text/javascript" src="menudata.js"></script>
-<script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Search',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
 </div><!-- top -->
-<div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
     <div id="nav-tree-contents">
       <div id="nav-sync" class="sync"></div>
@@ -92,6 +100,9 @@ $(function(){initNavTree('class_f_nav_swarms_debugger.html','','class_f_nav_swar
 </div>
 
 <div class="header">
+  <div class="summary">
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
+<a href="class_f_nav_swarms_debugger-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">FNavSwarmsDebugger Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -104,9 +115,11 @@ $(function(){initNavTree('class_f_nav_swarms_debugger.html','','class_f_nav_swar
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ad2df9f7c22705aca4821ec6c1d5c91f0" id="r_ad2df9f7c22705aca4821ec6c1d5c91f0"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2df9f7c22705aca4821ec6c1d5c91f0">DebugVoxelGrid</a> (const UWorld *World, const FVector &amp;Center, const FIntVector &amp;VoxelCount, const uint32 VoxelSize)</td></tr>
-<tr class="memitem:a11bcf426f26e819601224d02f81ea189" id="r_a11bcf426f26e819601224d02f81ea189"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a11bcf426f26e819601224d02f81ea189">DebugOccupiedGrid</a> (const UWorld *World, const FVector &amp;CameraPosition, const FVector &amp;CameraDirection, const TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt; &amp;NavVoxels, const <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> *Asset)</td></tr>
+<tr class="memitem:a0ff930ed687df622c5c5d433ed037b34" id="r_a0ff930ed687df622c5c5d433ed037b34"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ff930ed687df622c5c5d433ed037b34">DebugOccupiedGrid</a> (const UWorld *World, const <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> *Asset, bool bDebugOccupied)</td></tr>
 <tr class="memitem:a73985ba328b0504bb8c0913516e1f88f" id="r_a73985ba328b0504bb8c0913516e1f88f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73985ba328b0504bb8c0913516e1f88f">DebugBounds</a> (const UWorld *World, const FVector &amp;Location, const FVector &amp;BoundsExtend)</td></tr>
 <tr class="memitem:a1c00528fa8190830ebafc0c6e190ba31" id="r_a1c00528fa8190830ebafc0c6e190ba31"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c00528fa8190830ebafc0c6e190ba31">DebugPathfinding</a> (const UWorld *World, TMap&lt; int32, <a class="el" href="struct_f_nav_task_data.html">FNavTaskData</a> &gt; &amp;Paths)</td></tr>
+<tr class="memitem:a18b21a7600024f67a6a35eb5599975ca" id="r_a18b21a7600024f67a6a35eb5599975ca"><td class="memItemLeft" align="right" valign="top"><a id="a18b21a7600024f67a6a35eb5599975ca" name="a18b21a7600024f67a6a35eb5599975ca"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>AddLine</b> (TMap&lt; FVector, bool &gt; &amp;LineMap, const UWorld *World, const FVector &amp;Start, const FVector &amp;End, FColor Color)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Utility methods to debug a navigation grid. </p>
@@ -154,8 +167,8 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a11bcf426f26e819601224d02f81ea189" name="a11bcf426f26e819601224d02f81ea189"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a11bcf426f26e819601224d02f81ea189">&#9670;&#160;</a></span>DebugOccupiedGrid()</h2>
+<a id="a0ff930ed687df622c5c5d433ed037b34" name="a0ff930ed687df622c5c5d433ed037b34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ff930ed687df622c5c5d433ed037b34">&#9670;&#160;</a></span>DebugOccupiedGrid()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -171,22 +184,12 @@ Static Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>CameraPosition</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> *</td>          <td class="paramname"><span class="paramname"><em>Asset</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>CameraDirection</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>NavVoxels</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> *</td>          <td class="paramname"><span class="paramname"><em>Asset</em></span>&#160;)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>bDebugOccupied</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -198,9 +201,6 @@ Static Public Member Functions</h2></td></tr>
 <p>Shows in red a box over all the occupied voxels </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">World</td><td>Current level </td></tr>
-    <tr><td class="paramname">CameraPosition</td><td>World location of the camera </td></tr>
-    <tr><td class="paramname">CameraDirection</td><td>Direction the camera is facing </td></tr>
-    <tr><td class="paramname">NavVoxels</td><td>Grid of voxels </td></tr>
     <tr><td class="paramname">Asset</td><td>Data asset to debug </td></tr>
   </table>
   </dd>
@@ -294,13 +294,6 @@ Static Public Member Functions</h2></td></tr>
 </div>
 </div><!-- contents -->
 </div><!-- doc-content -->
-<div id="page-nav" class="page-nav-panel">
-<div id="page-nav-resize-handle"></div>
-<div id="page-nav-tree">
-<div id="page-nav-contents">
-</div><!-- page-nav-contents -->
-</div><!-- page-nav-tree -->
-</div><!-- page-nav -->
 </div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->

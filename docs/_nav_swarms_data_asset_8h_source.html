@@ -8,6 +8,7 @@
 <title>NavSwarms: C:/Users/andre/Documents/Unreal Projects/AndreAINavigation/Plugins/NavSwarms/Source/NavSwarms/Public/Assets/NavSwarmsDataAsset.h Source File</title>
 <link rel="icon" href="Icon128.png" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript">var page_layout=1;</script>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -18,10 +19,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
 <script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="CustomStyling.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<div id="side-nav" class="ui-resizable side-nav-resizable"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
 <table cellspacing="0" cellpadding="0">
@@ -29,11 +35,23 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.16</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
  </tr>
+   <tr><td colspan="2">        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Search" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td></tr>
  </tbody>
 </table>
 </div>
@@ -45,17 +63,7 @@ var searchBox = new SearchBox("searchBox", "search/",'.html');
 <script type="text/javascript">
 $(function() { codefold.init(); });
 </script>
-<script type="text/javascript" src="menudata.js"></script>
-<script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Search',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
 </div><!-- top -->
-<div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
     <div id="nav-tree-contents">
       <div id="nav-sync" class="sync"></div>
@@ -100,56 +108,71 @@ $(function(){initNavTree('_nav_swarms_data_asset_8h_source.html','',''); });
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;CollisionQueryParams.h&quot;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;NavSwarmsDataAsset.generated.h&quot;</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span></div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>UCLASS(BlueprintType)</div>
-<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="class_u_nav_swarms_data_asset.html">   18</a></span>class NAVSWARMS_API <a class="code hl_class" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> : public UDataAsset</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>{</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    GENERATED_BODY()</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    UPROPERTY(EditAnywhere)</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="class_u_nav_swarms_data_asset.html#a2978bb048fcf5778056edf124163a3ff">   27</a></span>    FString <a class="code hl_variable" href="class_u_nav_swarms_data_asset.html#a2978bb048fcf5778056edf124163a3ff">Name</a>;</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_u_nav_swarms_data_asset.html#a11e883e2b16f963e4a23a26dc44dd388">GetIndexFromLocalVector</a>(const FVector&amp; InVec) const;</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    FVector GetLocalVectorFromIndex(<span class="keywordtype">int</span> Index) const;</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    FVector GetWorldVectorFromIndex(<span class="keywordtype">int</span> Index) const;</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_u_nav_swarms_data_asset.html#aac1f5b59e3967baba5f3d4077f254256">GetIndexFromWorldVector</a>(const FVector&amp; InVec) const;</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keywordtype">int</span> GetVoxelSize()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> InternalVoxelSize; }</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    FIntVector GetGridSize()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> InternalGridSize; }</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="preprocessor">#if WITH_EDITOR</span><span class="preprocessor"></span></div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keywordtype">void</span> BakeNavData(FScopedSlowTask&amp; MainTask, FIntVector GridSize, uint32 VoxelSize, FVector Location,</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>                     int32 ObstacleChannels, int32 ShellChannels, int32 ShellThickness, <span class="keyword">const</span> TArray&lt;AActor*&gt;&amp; IgnoredActors, <span class="keyword">const</span> UWorld*</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>                     World);</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    UPROPERTY(VisibleAnywhere)</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    FIntVector InternalGridSize;</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    UPROPERTY(VisibleAnywhere)</div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keywordtype">int</span> InternalVoxelSize;</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    UPROPERTY(VisibleAnywhere)</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    FVector InternalCenter;</div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    UPROPERTY(VisibleAnywhere)</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    <span class="keywordtype">int</span> InternalDepth;</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    UPROPERTY(VisibleAnywhere)</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    FString AttachedFilePath;</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span> </div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="preprocessor">#if WITH_EDITOR</span></div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> PostLoad() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> PostEditChangeProperty(FPropertyChangedEvent&amp; PropertyChangedEvent) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> BeginDestroy() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>};</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;Voxels/NavVoxel.h&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;NavSwarmsDataAsset.generated.h&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>UCLASS(BlueprintType)</div>
+<div class="foldopen" id="foldopen00019" data-start="{" data-end="};">
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="class_u_nav_swarms_data_asset.html">   19</a></span>class NAVSWARMS_API <a class="code hl_class" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a> : public UDataAsset</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>{</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    GENERATED_BODY()</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    TArray&lt;FNavVoxel&gt; NavVoxels;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    TArray&lt;int32&gt; OccupiedIndexes;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_u_nav_swarms_data_asset.html#a5c32ab3f47ebccef6c4da953295eea4e">LoadAsset</a>();</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    FVector <a class="code hl_function" href="class_u_nav_swarms_data_asset.html#a8b3d793f62cb1baf51666682b7bab946">GetRandomLocation</a>();</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    FVector <a class="code hl_function" href="class_u_nav_swarms_data_asset.html#ad476ec19ce18801a0c761cbbf76afbd1">GetRandomLocationInSphere</a>(<span class="keyword">const</span> FVector&amp; InitialLocation, <span class="keywordtype">float</span> Radius) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    FVector <a class="code hl_function" href="class_u_nav_swarms_data_asset.html#ae7c0a1be6ffb3c82e8e5fd3cef937433">GetWorldVectorFromIndex</a>(<span class="keywordtype">int</span> Index) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_u_nav_swarms_data_asset.html#aac1f5b59e3967baba5f3d4077f254256">GetIndexFromWorldVector</a>(<span class="keyword">const</span> FVector&amp; InVec) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_u_nav_swarms_data_asset.html#ade382d53f79bb08e615c94a244642b18">GetNeighborIndex</a>(<span class="keyword">const</span> FVector&amp; Direction, <span class="keywordtype">int</span> Index) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="class_u_nav_swarms_data_asset.html#a8f90cca3c3fa80b3ec7fb2cbc1fb7dd6">   68</a></span>    FORCEINLINE <span class="keywordtype">int</span> <a class="code hl_function" href="class_u_nav_swarms_data_asset.html#a8f90cca3c3fa80b3ec7fb2cbc1fb7dd6">GetVoxelSize</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> InternalVoxelSize; }</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="class_u_nav_swarms_data_asset.html#ae0270b630fcce9cfd50e0d2d6a429742">   73</a></span>    FORCEINLINE FIntVector <a class="code hl_function" href="class_u_nav_swarms_data_asset.html#ae0270b630fcce9cfd50e0d2d6a429742">GetGridSize</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> InternalGridSize; }</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    FORCEINLINE <span class="keywordtype">bool</span> IsLoaded()<span class="keyword"> const </span>{<span class="keywordflow">return</span> bIsLoaded;}</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    <span class="keywordtype">void</span> MarkAreaNonNavigable(<span class="keyword">const</span> FVector&amp; Location, <span class="keyword">const</span> FVector&amp; HalfExtends);</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="preprocessor">#if WITH_EDITOR</span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keywordtype">void</span> BakeNavData(FScopedSlowTask&amp; MainTask, FIntVector GridSize, uint32 VoxelSize, FVector Location,</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>                     int32 ObstacleChannels, int32 ShellChannels, int32 ShellThickness,</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>                     <span class="keyword">const</span> TArray&lt;AActor*&gt;&amp; IgnoredActors, <span class="keywordtype">bool</span> bFloodFill, TArray&lt;FVector&gt;&amp; FloodFillHints, <span class="keyword">const</span> UWorld* World);</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    <span class="keywordtype">int</span> MainPass(FScopedSlowTask&amp; MainTask, int32 ObstacleChannels, int32 ShellChannels, <span class="keyword">const</span> UWorld* World, TArray&lt;FNavVoxel&gt;&amp;</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>                 BakedNavVoxels, <span class="keywordtype">float</span> Thickness, FCollisionShape Shape, FCollisionQueryParams Params, FCollisionObjectQueryParams</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>                 Obstacles, FCollisionObjectQueryParams Shells) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span> </div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    <span class="keywordtype">void</span> FloodFillPass(FScopedSlowTask&amp; MainTask, TArray&lt;FNavVoxel&gt;&amp; BakedNavVoxels, <span class="keywordtype">bool</span> bFloodFill, TArray&lt;FVector&gt;&amp; FloodFillHints, <span class="keywordtype">float</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>                       JobLength) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span> </div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span> </div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    UPROPERTY()</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    TArray&lt;uint8&gt; CompressedData;</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    UPROPERTY(VisibleAnywhere)</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>    FIntVector InternalGridSize;</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    UPROPERTY(VisibleAnywhere)</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    <span class="keywordtype">int</span> InternalVoxelSize;</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    UPROPERTY(VisibleAnywhere)</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    FVector InternalCenter;</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    UPROPERTY(VisibleAnywhere)</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    <span class="keywordtype">int</span> InternalDepth;</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span> </div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    <span class="keywordtype">bool</span> bIsLoaded;</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    TArray&lt;int32&gt; AvailableIndexes;</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>};</div>
 </div>
-<div class="ttc" id="aclass_u_nav_swarms_data_asset_html"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></div><div class="ttdoc">Stores information about a navigation grid.</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.h:19</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_data_asset_html_a11e883e2b16f963e4a23a26dc44dd388"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html#a11e883e2b16f963e4a23a26dc44dd388">UNavSwarmsDataAsset::GetIndexFromLocalVector</a></div><div class="ttdeci">int GetIndexFromLocalVector(const FVector &amp;InVec) const</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.cpp:158</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_data_asset_html_a2978bb048fcf5778056edf124163a3ff"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html#a2978bb048fcf5778056edf124163a3ff">UNavSwarmsDataAsset::Name</a></div><div class="ttdeci">FString Name</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.h:27</div></div>
-<div class="ttc" id="aclass_u_nav_swarms_data_asset_html_aac1f5b59e3967baba5f3d4077f254256"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html#aac1f5b59e3967baba5f3d4077f254256">UNavSwarmsDataAsset::GetIndexFromWorldVector</a></div><div class="ttdeci">int GetIndexFromWorldVector(const FVector &amp;InVec) const</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.cpp:184</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_data_asset_html"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></div><div class="ttdoc">Stores information about a navigation grid.</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.h:20</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_data_asset_html_a5c32ab3f47ebccef6c4da953295eea4e"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html#a5c32ab3f47ebccef6c4da953295eea4e">UNavSwarmsDataAsset::LoadAsset</a></div><div class="ttdeci">void LoadAsset()</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.cpp:192</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_data_asset_html_a8b3d793f62cb1baf51666682b7bab946"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html#a8b3d793f62cb1baf51666682b7bab946">UNavSwarmsDataAsset::GetRandomLocation</a></div><div class="ttdeci">FVector GetRandomLocation()</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.cpp:232</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_data_asset_html_a8f90cca3c3fa80b3ec7fb2cbc1fb7dd6"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html#a8f90cca3c3fa80b3ec7fb2cbc1fb7dd6">UNavSwarmsDataAsset::GetVoxelSize</a></div><div class="ttdeci">FORCEINLINE int GetVoxelSize() const</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.h:68</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_data_asset_html_aac1f5b59e3967baba5f3d4077f254256"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html#aac1f5b59e3967baba5f3d4077f254256">UNavSwarmsDataAsset::GetIndexFromWorldVector</a></div><div class="ttdeci">int GetIndexFromWorldVector(const FVector &amp;InVec) const</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.cpp:259</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_data_asset_html_ad476ec19ce18801a0c761cbbf76afbd1"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html#ad476ec19ce18801a0c761cbbf76afbd1">UNavSwarmsDataAsset::GetRandomLocationInSphere</a></div><div class="ttdeci">FVector GetRandomLocationInSphere(const FVector &amp;InitialLocation, float Radius) const</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.cpp:238</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_data_asset_html_ade382d53f79bb08e615c94a244642b18"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html#ade382d53f79bb08e615c94a244642b18">UNavSwarmsDataAsset::GetNeighborIndex</a></div><div class="ttdeci">int GetNeighborIndex(const FVector &amp;Direction, int Index) const</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.cpp:274</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_data_asset_html_ae0270b630fcce9cfd50e0d2d6a429742"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html#ae0270b630fcce9cfd50e0d2d6a429742">UNavSwarmsDataAsset::GetGridSize</a></div><div class="ttdeci">FORCEINLINE FIntVector GetGridSize() const</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.h:73</div></div>
+<div class="ttc" id="aclass_u_nav_swarms_data_asset_html_ae7c0a1be6ffb3c82e8e5fd3cef937433"><div class="ttname"><a href="class_u_nav_swarms_data_asset.html#ae7c0a1be6ffb3c82e8e5fd3cef937433">UNavSwarmsDataAsset::GetWorldVectorFromIndex</a></div><div class="ttdeci">FVector GetWorldVectorFromIndex(int Index) const</div><div class="ttdef"><b>Definition</b> NavSwarmsDataAsset.cpp:248</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

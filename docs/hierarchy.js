@@ -5,7 +5,6 @@ var hierarchy =
     ] ],
     [ "FNavSwarmsDebugger", "class_f_nav_swarms_debugger.html", null ],
     [ "FNavSwarmsPathfinder", "class_f_nav_swarms_pathfinder.html", null ],
-    [ "FNavSwarmsSerializer", "class_f_nav_swarms_serializer.html", null ],
     [ "FNavTaskData", "struct_f_nav_task_data.html", null ],
     [ "FNavVoxel", "struct_f_nav_voxel.html", null ],
     [ "FPathParameters", "struct_f_path_parameters.html", null ],

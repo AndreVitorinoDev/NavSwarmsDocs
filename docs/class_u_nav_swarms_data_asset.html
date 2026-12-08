@@ -8,6 +8,7 @@
 <title>NavSwarms: UNavSwarmsDataAsset Class Reference</title>
 <link rel="icon" href="Icon128.png" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript">var page_layout=1;</script>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -18,10 +19,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
 <script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="CustomStyling.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<div id="side-nav" class="ui-resizable side-nav-resizable"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
 <table cellspacing="0" cellpadding="0">
@@ -29,11 +35,23 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.16</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
  </tr>
+   <tr><td colspan="2">        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Search" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td></tr>
  </tbody>
 </table>
 </div>
@@ -45,17 +63,7 @@ var searchBox = new SearchBox("searchBox", "search/",'.html');
 <script type="text/javascript">
 $(function() { codefold.init(); });
 </script>
-<script type="text/javascript" src="menudata.js"></script>
-<script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Search',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
 </div><!-- top -->
-<div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
     <div id="nav-tree-contents">
       <div id="nav-sync" class="sync"></div>
@@ -92,6 +100,10 @@ $(function(){initNavTree('class_u_nav_swarms_data_asset.html','','class_u_nav_sw
 </div>
 
 <div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="class_u_nav_swarms_data_asset-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">UNavSwarmsDataAsset Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -103,47 +115,54 @@ $(function(){initNavTree('class_u_nav_swarms_data_asset.html','','class_u_nav_sw
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a11e883e2b16f963e4a23a26dc44dd388" id="r_a11e883e2b16f963e4a23a26dc44dd388"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a11e883e2b16f963e4a23a26dc44dd388">GetIndexFromLocalVector</a> (const FVector &amp;InVec) const</td></tr>
-<tr class="memitem:a5c04ce9b8ae193f31eb46866d0f8a96d" id="r_a5c04ce9b8ae193f31eb46866d0f8a96d"><td class="memItemLeft" align="right" valign="top"><a id="a5c04ce9b8ae193f31eb46866d0f8a96d" name="a5c04ce9b8ae193f31eb46866d0f8a96d"></a>
-FVector&#160;</td><td class="memItemRight" valign="bottom"><b>GetLocalVectorFromIndex</b> (int Index) const</td></tr>
-<tr class="memitem:ae7c0a1be6ffb3c82e8e5fd3cef937433" id="r_ae7c0a1be6ffb3c82e8e5fd3cef937433"><td class="memItemLeft" align="right" valign="top"><a id="ae7c0a1be6ffb3c82e8e5fd3cef937433" name="ae7c0a1be6ffb3c82e8e5fd3cef937433"></a>
-FVector&#160;</td><td class="memItemRight" valign="bottom"><b>GetWorldVectorFromIndex</b> (int Index) const</td></tr>
+<tr class="memitem:a5c32ab3f47ebccef6c4da953295eea4e" id="r_a5c32ab3f47ebccef6c4da953295eea4e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5c32ab3f47ebccef6c4da953295eea4e">LoadAsset</a> ()</td></tr>
+<tr class="memitem:a8b3d793f62cb1baf51666682b7bab946" id="r_a8b3d793f62cb1baf51666682b7bab946"><td class="memItemLeft" align="right" valign="top">FVector&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b3d793f62cb1baf51666682b7bab946">GetRandomLocation</a> ()</td></tr>
+<tr class="memitem:ad476ec19ce18801a0c761cbbf76afbd1" id="r_ad476ec19ce18801a0c761cbbf76afbd1"><td class="memItemLeft" align="right" valign="top">FVector&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad476ec19ce18801a0c761cbbf76afbd1">GetRandomLocationInSphere</a> (const FVector &amp;InitialLocation, float Radius) const</td></tr>
+<tr class="memitem:ae7c0a1be6ffb3c82e8e5fd3cef937433" id="r_ae7c0a1be6ffb3c82e8e5fd3cef937433"><td class="memItemLeft" align="right" valign="top">FVector&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7c0a1be6ffb3c82e8e5fd3cef937433">GetWorldVectorFromIndex</a> (int Index) const</td></tr>
 <tr class="memitem:aac1f5b59e3967baba5f3d4077f254256" id="r_aac1f5b59e3967baba5f3d4077f254256"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac1f5b59e3967baba5f3d4077f254256">GetIndexFromWorldVector</a> (const FVector &amp;InVec) const</td></tr>
-<tr class="memitem:a1839dce172815ebdd2bd76cc05166c2d" id="r_a1839dce172815ebdd2bd76cc05166c2d"><td class="memItemLeft" align="right" valign="top"><a id="a1839dce172815ebdd2bd76cc05166c2d" name="a1839dce172815ebdd2bd76cc05166c2d"></a>
-int&#160;</td><td class="memItemRight" valign="bottom"><b>GetVoxelSize</b> () const</td></tr>
-<tr class="memitem:a12f9efe94b5da2e6b711f5aef3058787" id="r_a12f9efe94b5da2e6b711f5aef3058787"><td class="memItemLeft" align="right" valign="top"><a id="a12f9efe94b5da2e6b711f5aef3058787" name="a12f9efe94b5da2e6b711f5aef3058787"></a>
-FIntVector&#160;</td><td class="memItemRight" valign="bottom"><b>GetGridSize</b> () const</td></tr>
+<tr class="memitem:ade382d53f79bb08e615c94a244642b18" id="r_ade382d53f79bb08e615c94a244642b18"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade382d53f79bb08e615c94a244642b18">GetNeighborIndex</a> (const FVector &amp;Direction, int Index) const</td></tr>
+<tr class="memitem:a8f90cca3c3fa80b3ec7fb2cbc1fb7dd6" id="r_a8f90cca3c3fa80b3ec7fb2cbc1fb7dd6"><td class="memItemLeft" align="right" valign="top">FORCEINLINE int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f90cca3c3fa80b3ec7fb2cbc1fb7dd6">GetVoxelSize</a> () const</td></tr>
+<tr class="memitem:ae0270b630fcce9cfd50e0d2d6a429742" id="r_ae0270b630fcce9cfd50e0d2d6a429742"><td class="memItemLeft" align="right" valign="top">FORCEINLINE FIntVector&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0270b630fcce9cfd50e0d2d6a429742">GetGridSize</a> () const</td></tr>
+<tr class="memitem:afc2114d9089810da2da3724f420ff4d0" id="r_afc2114d9089810da2da3724f420ff4d0"><td class="memItemLeft" align="right" valign="top"><a id="afc2114d9089810da2da3724f420ff4d0" name="afc2114d9089810da2da3724f420ff4d0"></a>
+FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsLoaded</b> () const</td></tr>
+<tr class="memitem:a89a4640207c200d1c7c9f5a838ebd45f" id="r_a89a4640207c200d1c7c9f5a838ebd45f"><td class="memItemLeft" align="right" valign="top"><a id="a89a4640207c200d1c7c9f5a838ebd45f" name="a89a4640207c200d1c7c9f5a838ebd45f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>MarkAreaNonNavigable</b> (const FVector &amp;Location, const FVector &amp;HalfExtends)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a2978bb048fcf5778056edf124163a3ff" id="r_a2978bb048fcf5778056edf124163a3ff"><td class="memItemLeft" align="right" valign="top">FString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2978bb048fcf5778056edf124163a3ff">Name</a></td></tr>
+<tr class="memitem:abadc64876348764f1fc5f7f5e7b89388" id="r_abadc64876348764f1fc5f7f5e7b89388"><td class="memItemLeft" align="right" valign="top"><a id="abadc64876348764f1fc5f7f5e7b89388" name="abadc64876348764f1fc5f7f5e7b89388"></a>
+TArray&lt; <a class="el" href="struct_f_nav_voxel.html">FNavVoxel</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>NavVoxels</b></td></tr>
+<tr class="memitem:acdd7fbd3955fdc93574a45aac7b86375" id="r_acdd7fbd3955fdc93574a45aac7b86375"><td class="memItemLeft" align="right" valign="top"><a id="acdd7fbd3955fdc93574a45aac7b86375" name="acdd7fbd3955fdc93574a45aac7b86375"></a>
+TArray&lt; int32 &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>OccupiedIndexes</b></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Stores information about a navigation grid. </p>
 <p>Responsible for creating and saving the current navigation grid, keeping important information about the grid. Since the grid is stored on a binary file (.vox) located in the root "content" folder, it keeps track of what file is associated with it, if the UDataAsset is deleted or modified, the ".vox" file will also be deleted/modified Also contains some useful methods to convert from world locations to linear array indexes and vice versa</p>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="class_f_nav_swarms_serializer.html" title="Saves the grid data into a .vox file.">FNavSwarmsSerializer</a> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd>FNavSwarmsSerializer </dd></dl>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a11e883e2b16f963e4a23a26dc44dd388" name="a11e883e2b16f963e4a23a26dc44dd388"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a11e883e2b16f963e4a23a26dc44dd388">&#9670;&#160;</a></span>GetIndexFromLocalVector()</h2>
+<a id="ae0270b630fcce9cfd50e0d2d6a429742" name="ae0270b630fcce9cfd50e0d2d6a429742"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0270b630fcce9cfd50e0d2d6a429742">&#9670;&#160;</a></span>GetGridSize()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int UNavSwarmsDataAsset::GetIndexFromLocalVector </td>
+          <td class="memname">FORCEINLINE FIntVector UNavSwarmsDataAsset::GetGridSize </td>
           <td>(</td>
-          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>InVec</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
-<p>Finds the index of the closest voxel to the given voxel location </p><dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">InVec</td><td>Voxel location vector </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Index of the closest voxel to that position </dd></dl>
+<p>Returns the total size of the grid on X,Y and Z </p><dl class="section return"><dt>Returns</dt><dd>Size of the grid </dd></dl>
 
 </div>
 </div>
@@ -172,31 +191,153 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a2978bb048fcf5778056edf124163a3ff" name="a2978bb048fcf5778056edf124163a3ff"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2978bb048fcf5778056edf124163a3ff">&#9670;&#160;</a></span>Name</h2>
+<a id="ade382d53f79bb08e615c94a244642b18" name="ade382d53f79bb08e615c94a244642b18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade382d53f79bb08e615c94a244642b18">&#9670;&#160;</a></span>GetNeighborIndex()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">FString UNavSwarmsDataAsset::Name</td>
+          <td class="memname">int UNavSwarmsDataAsset::GetNeighborIndex </td>
+          <td>(</td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>Direction</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>Index</em></span>&#160;) const</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Name of the file when baked </p>
+<p>Finds the index of the Neighbor voxel in the direction </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Direction</td><td>Direction of the neighbor </td></tr>
+    <tr><td class="paramname">Index</td><td>Center voxel index </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Index of the closest voxel to that position </dd></dl>
+
+</div>
+</div>
+<a id="a8b3d793f62cb1baf51666682b7bab946" name="a8b3d793f62cb1baf51666682b7bab946"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b3d793f62cb1baf51666682b7bab946">&#9670;&#160;</a></span>GetRandomLocation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FVector UNavSwarmsDataAsset::GetRandomLocation </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Finds a random location inside the voxel grid </p><dl class="section return"><dt>Returns</dt><dd>A location inside the grid </dd></dl>
+
+</div>
+</div>
+<a id="ad476ec19ce18801a0c761cbbf76afbd1" name="ad476ec19ce18801a0c761cbbf76afbd1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad476ec19ce18801a0c761cbbf76afbd1">&#9670;&#160;</a></span>GetRandomLocationInSphere()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FVector UNavSwarmsDataAsset::GetRandomLocationInSphere </td>
+          <td>(</td>
+          <td class="paramtype">const FVector &amp;</td>          <td class="paramname"><span class="paramname"><em>InitialLocation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>Radius</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Finds a random location inside a sphere around the given location </p><dl class="section remark"><dt>Remarks</dt><dd>It returns InitialLocation if it can't find a voxel </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InitialLocation</td><td>Center of the sphere </td></tr>
+    <tr><td class="paramname">Radius</td><td>Radius of the sphere </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A location inside the grid </dd></dl>
+
+</div>
+</div>
+<a id="a8f90cca3c3fa80b3ec7fb2cbc1fb7dd6" name="a8f90cca3c3fa80b3ec7fb2cbc1fb7dd6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f90cca3c3fa80b3ec7fb2cbc1fb7dd6">&#9670;&#160;</a></span>GetVoxelSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE int UNavSwarmsDataAsset::GetVoxelSize </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the size of the voxel of this baked grid </p><dl class="section return"><dt>Returns</dt><dd>Size of the voxel </dd></dl>
+
+</div>
+</div>
+<a id="ae7c0a1be6ffb3c82e8e5fd3cef937433" name="ae7c0a1be6ffb3c82e8e5fd3cef937433"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7c0a1be6ffb3c82e8e5fd3cef937433">&#9670;&#160;</a></span>GetWorldVectorFromIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FVector UNavSwarmsDataAsset::GetWorldVectorFromIndex </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>Index</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Calculates the world space position of the given index </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Index</td><td>Array index </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Position in world space </dd></dl>
+
+</div>
+</div>
+<a id="a5c32ab3f47ebccef6c4da953295eea4e" name="a5c32ab3f47ebccef6c4da953295eea4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c32ab3f47ebccef6c4da953295eea4e">&#9670;&#160;</a></span>LoadAsset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UNavSwarmsDataAsset::LoadAsset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Loads the NavVoxels array from the compressed data stored in the asset </p>
 
 </div>
 </div>
 </div><!-- contents -->
 </div><!-- doc-content -->
-<div id="page-nav" class="page-nav-panel">
-<div id="page-nav-resize-handle"></div>
-<div id="page-nav-tree">
-<div id="page-nav-contents">
-</div><!-- page-nav-contents -->
-</div><!-- page-nav-tree -->
-</div><!-- page-nav -->
 </div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->

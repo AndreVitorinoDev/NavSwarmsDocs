@@ -8,6 +8,7 @@
 <title>NavSwarms: NavSwarms</title>
 <link rel="icon" href="Icon128.png" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript">var page_layout=1;</script>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -18,10 +19,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
 <script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="CustomStyling.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<div id="side-nav" class="ui-resizable side-nav-resizable"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
 <table cellspacing="0" cellpadding="0">
@@ -29,11 +35,23 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.16</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
  </tr>
+   <tr><td colspan="2">        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Search" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td></tr>
  </tbody>
 </table>
 </div>
@@ -45,17 +63,7 @@ var searchBox = new SearchBox("searchBox", "search/",'.html');
 <script type="text/javascript">
 $(function() { codefold.init(); });
 </script>
-<script type="text/javascript" src="menudata.js"></script>
-<script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Search',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
 </div><!-- top -->
-<div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
     <div id="nav-tree-contents">
       <div id="nav-sync" class="sync"></div>
@@ -95,13 +103,13 @@ $(function(){initNavTree('index.html','',''); });
   <div class="headertitle"><div class="title">NavSwarms </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="md__c_1_2_users_2andre_2_documents_2_unreal_01_projects_2_andre_a_i_navigation_2_plugins_2_nav_swarms_2_r_e_a_d_m_e"></a></p>
+<div class="textblock"><p><a class="anchor" id="navswarms"></a></p>
 <blockquote class="doxtable">
 <p>3D voxel-based pathfinding for aerial AI in Unreal Engine 5. </p>
 </blockquote>
 <p>NavSwarms is an Unreal Engine 5 plugin that provides efficient 3D pathfinding through baked voxel grids. It is designed for aerial agents that require spatial navigation beyond what the native Unreal navigation system offers, using a threaded, optimized A* implementation managed through a dedicated Actor component.</p>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+<h1 class="doxsection"><a class="anchor" id="keyFeatures"></a>
 Key Features</h1>
 <ul>
 <li><b>Navigation Manager Actor</b> — Central component for configuring and controlling the navigation grid at runtime and in-editor.</li>
@@ -111,7 +119,7 @@ Key Features</h1>
 <li><b>Debug Visualization</b> — In-editor tools to visualize grid bounds, occupied voxels, and active paths.</li>
 </ul>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+<h1 class="doxsection"><a class="anchor" id="requirements"></a>
 Requirements</h1>
 <ul>
 <li>Unreal Engine 5.x</li>
@@ -119,7 +127,7 @@ Requirements</h1>
 <li>A C++-enabled Unreal project</li>
 </ul>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+<h1 class="doxsection"><a class="anchor" id="installation"></a>
 Installation</h1>
 <ol type="1">
 <li>In your project's root directory, locate or create a <span class="tt">Plugins</span> folder.</li>
@@ -133,7 +141,7 @@ Installation</h1>
 </ol>
 <p>Documentation for the latest release is available <a href="https://andrevitorinodev.github.io/NavSwarmsDocs/">here</a>.</p>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+<h1 class="doxsection"><a class="anchor" id="quickStart"></a>
 Quick Start</h1>
 <ul>
 <li>Create a <b>NavSwarmsDataAsset</b> somewhere in your contents folder.</li>
@@ -147,7 +155,7 @@ Quick Start</h1>
 </ul>
 <p>If something went wrong errors will be reported in the Output Log.</p>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+<h1 class="doxsection"><a class="anchor" id="notesLimitations"></a>
 Notes &amp; Limitations</h1>
 <ul>
 <li>NavSwarms is designed exclusively for <b>aerial agents</b> and does not integrate with Unreal's native Navigation Mesh system.</li>

@@ -8,6 +8,7 @@
 <title>NavSwarms: Member List</title>
 <link rel="icon" href="Icon128.png" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript">var page_layout=1;</script>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -18,10 +19,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
 <script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="CustomStyling.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<div id="side-nav" class="ui-resizable side-nav-resizable"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
 <table cellspacing="0" cellpadding="0">
@@ -29,11 +35,23 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="Icon128.png"/></td>
   <td id="projectalign">
-   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.0</span>
+   <div id="projectname">NavSwarms<span id="projectnumber">&#160;beta 1.1.16</span>
    </div>
    <div id="projectbrief">Unreal plugin for aerial AI navigation</div>
   </td>
  </tr>
+   <tr><td colspan="2">        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Search" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td></tr>
  </tbody>
 </table>
 </div>
@@ -45,17 +63,7 @@ var searchBox = new SearchBox("searchBox", "search/",'.html');
 <script type="text/javascript">
 $(function() { codefold.init(); });
 </script>
-<script type="text/javascript" src="menudata.js"></script>
-<script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Search',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
 </div><!-- top -->
-<div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
     <div id="nav-tree-contents">
       <div id="nav-sync" class="sync"></div>
@@ -98,13 +106,18 @@ $(function(){initNavTree('class_u_nav_swarms_data_asset.html','',''); });
 
 <p>This is the complete list of members for <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a>, including all inherited members.</p>
 <table class="directory">
-  <tr bgcolor="#f0f0f0" class="even"><td class="entry"><b>GetGridSize</b>() const (defined in <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a>)</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html#a11e883e2b16f963e4a23a26dc44dd388">GetIndexFromLocalVector</a>(const FVector &amp;InVec) const</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html#aac1f5b59e3967baba5f3d4077f254256">GetIndexFromWorldVector</a>(const FVector &amp;InVec) const</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
-  <tr bgcolor="#f0f0f0" class="odd"><td class="entry"><b>GetLocalVectorFromIndex</b>(int Index) const (defined in <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a>)</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
-  <tr bgcolor="#f0f0f0" class="even"><td class="entry"><b>GetVoxelSize</b>() const (defined in <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a>)</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr bgcolor="#f0f0f0" class="odd"><td class="entry"><b>GetWorldVectorFromIndex</b>(int Index) const (defined in <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a>)</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html#a2978bb048fcf5778056edf124163a3ff">Name</a></td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html#ae0270b630fcce9cfd50e0d2d6a429742">GetGridSize</a>() const</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html#aac1f5b59e3967baba5f3d4077f254256">GetIndexFromWorldVector</a>(const FVector &amp;InVec) const</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html#ade382d53f79bb08e615c94a244642b18">GetNeighborIndex</a>(const FVector &amp;Direction, int Index) const</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html#a8b3d793f62cb1baf51666682b7bab946">GetRandomLocation</a>()</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html#ad476ec19ce18801a0c761cbbf76afbd1">GetRandomLocationInSphere</a>(const FVector &amp;InitialLocation, float Radius) const</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html#a8f90cca3c3fa80b3ec7fb2cbc1fb7dd6">GetVoxelSize</a>() const</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html#ae7c0a1be6ffb3c82e8e5fd3cef937433">GetWorldVectorFromIndex</a>(int Index) const</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
+  <tr bgcolor="#f0f0f0" class="odd"><td class="entry"><b>IsLoaded</b>() const (defined in <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a>)</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html#a5c32ab3f47ebccef6c4da953295eea4e">LoadAsset</a>()</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
+  <tr bgcolor="#f0f0f0" class="odd"><td class="entry"><b>MarkAreaNonNavigable</b>(const FVector &amp;Location, const FVector &amp;HalfExtends) (defined in <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a>)</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
+  <tr bgcolor="#f0f0f0" class="even"><td class="entry"><b>NavVoxels</b> (defined in <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a>)</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
+  <tr bgcolor="#f0f0f0" class="odd"><td class="entry"><b>OccupiedIndexes</b> (defined in <a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a>)</td><td class="entry"><a class="el" href="class_u_nav_swarms_data_asset.html">UNavSwarmsDataAsset</a></td><td class="entry"></td></tr>
 </table></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

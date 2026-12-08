@@ -1,0 +1,113 @@
+/* footer bar */
+.navpath {
+    display: none;
+    height: 0;
+    border: none;
+}
+
+/* The main title/project name in the header */
+#projectname {
+    color: #C9D1D9;
+}
+
+/* Subtitle/version */
+#projectbrief {
+    color: #C9D1D9;
+}
+
+/* Top header bar */
+#titlearea {
+    background-color: #111 !important;
+    border-right: 1px solid #c9801a;
+}
+
+/* Navigation tree panel */
+#nav-tree {
+    background-color: #111;
+    border-right: 1px solid #c9801a;
+}
+
+#nav-tree .item {
+    padding: 5px 10px 1px 15px !important;
+}
+
+#nav-tree .selected {
+  background-color: #262626;
+}
+
+#nav-tree .selected span.arrowhead {
+  border-right: 2px solid #c8a41b;
+  border-bottom: 2px solid #c9801a;
+}
+
+#nav-tree span.arrowhead.opened {
+  transform: rotate(0deg) !important;
+}
+
+#nav-tree span.arrowhead {
+  border-right: 2px solid #c8a41b;
+  border-bottom: 2px solid #c9801a;
+}
+
+#nav-tree .label a {
+  padding: 2px;
+  color: #C9D1D9;
+}
+
+#nav-tree .selected a {
+  color: #C9D1D9;
+}
+
+#MSearchBox {
+  background: black;
+  border: 1px solid #c9801a;
+}
+
+.search-icon::before {
+  background: black;
+  border: 1.5px solid #C9D1D9;
+}
+
+.search-icon::after {
+  background: black;
+  border: 1.5px solid #C9D1D9;
+}
+
+.search-icon-dropdown {
+  border-top: 3px solid #C9D1D9;
+}
+
+#MSearchField {
+  color: #C9D1D9;
+
+}
+
+dark-mode-toggle {
+  color: var(--citation-label-color);
+}
+
+html.dark-mode {
+  --glow-color: #c8a41b;
+  --page-background-color: #090909;
+  --page-foreground-color: #C9D1D9;  
+  --page-link-color: #c9801a;
+  --memdef-proto-background-color: #111;
+  --memdef-param-name-color: #C8A41B;
+  --group-header-separator-color: #111;
+  --memdef-proto-text-color: #fff;
+  --note-color-bg: #262626;
+  --note-color-hl: #c8a41b;
+  --note-color-text: #c6bb9c;
+  --citation-label-color: #C9D1D9;
+}
+
+html {
+  --glow-color: #c8a41b;
+  --page-background-color: #eee;
+  --page-foreground-color: #090909;  
+  --page-link-color: #c9801a;  
+  --memdef-proto-background-color: #fff;
+  --memdef-param-name-color: #C8A41B;
+  --group-header-separator-color: #fff;
+  --citation-label-color: #C8A41B;
+}

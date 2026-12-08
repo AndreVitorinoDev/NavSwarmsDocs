@@ -25,34 +25,39 @@
 var NAVTREE =
 [
   [ "NavSwarms", "index.html", [
-    [ "Key Features", "index.html#autotoc_md2", null ],
-    [ "Requirements", "index.html#autotoc_md4", null ],
-    [ "Installation", "index.html#autotoc_md6", null ],
-    [ "Quick Start", "index.html#autotoc_md8", null ],
-    [ "Notes &amp; Limitations", "index.html#autotoc_md10", null ],
-    [ "Blueprint API", "md__extra_documentation_2_blueprints_a_p_i.html", [
-      [ "Get NavManager Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md13", null ],
-      [ "Start Pathfind To Actor Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md15", null ],
-      [ "Start Pathfind To Location Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md17", null ],
-      [ "Stop Pathfinding on Actor Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md19", null ],
-      [ "Get Path For Actor Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md21", null ],
-      [ "Get Path Point at Distance Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md23", null ],
-      [ "Get Heading Vector at Distance Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md25", null ],
-      [ "Update Path Parameters Node", "md__extra_documentation_2_blueprints_a_p_i.html#autotoc_md27", null ]
+    [ "Key Features", "index.html#keyFeatures", null ],
+    [ "Requirements", "index.html#requirements", null ],
+    [ "Installation", "index.html#installation", null ],
+    [ "Quick Start", "index.html#quickStart", null ],
+    [ "Notes &amp; Limitations", "index.html#notesLimitations", null ],
+    [ "Blueprint", "blueprint_api.html", [
+      [ "Get NavManager Node", "blueprint_api.html#getNavManager", null ],
+      [ "Start Pathfind To Actor Node", "blueprint_api.html#startPathFindingToActor", null ],
+      [ "Start Pathfind To Location Node", "blueprint_api.html#startPathfindingToLocation", null ],
+      [ "Stop Pathfinding on Actor Node", "blueprint_api.html#stopPathfindingonActor", null ],
+      [ "Get Path For Actor Node", "blueprint_api.html#getPathForActor", null ],
+      [ "Get Path Point at Distance Node", "blueprint_api.html#getPathPointAtDistance", null ],
+      [ "Get Heading Vector at Distance Node", "blueprint_api.html#getHeadingVectorAtDistance", null ],
+      [ "Update Path Parameters Node", "blueprint_api.html#updatePathParameters", null ]
     ] ],
-    [ "ChangeLog", "md__extra_documentation_2_change_log.html", [
-      [ "Version beta 1.1.0", "md__extra_documentation_2_change_log.html#autotoc_md30", [
-        [ "Optimization", "md__extra_documentation_2_change_log.html#autotoc_md31", null ],
-        [ "Bugfixing", "md__extra_documentation_2_change_log.html#autotoc_md32", null ],
-        [ "Features", "md__extra_documentation_2_change_log.html#autotoc_md33", null ],
-        [ "Misc", "md__extra_documentation_2_change_log.html#autotoc_md34", null ]
+    [ "Changelog", "changelog.html", [
+      [ "Version beta 1.1.16", "changelog.html#b_1_1_16", [
+        [ "Optimization", "changelog.html#b_1_1_16_optimizations", null ],
+        [ "Bugfixing", "changelog.html#b_1_1_16_bugfixes", null ],
+        [ "Features", "changelog.html#b_1_1_16_features", null ],
+        [ "Misc", "changelog.html#b_1_1_16_misc", null ]
       ] ],
-      [ "Version beta 1.0.0", "md__extra_documentation_2_change_log.html#autotoc_md36", null ]
+      [ "Version beta 1.1.0", "changelog.html#b_1_1_0", [
+        [ "Optimization", "changelog.html#b_1_1_0_optimizations", null ],
+        [ "Bugfixing", "changelog.html#b_1_1_0_bugfixes", null ],
+        [ "Features", "changelog.html#b_1_1_0_features", null ],
+        [ "Misc", "changelog.html#b_1_1_0_misc", null ]
+      ] ],
+      [ "Version beta 1.0.0", "changelog.html#b_1_0_0", null ]
     ] ],
-    [ "Roadmap", "md__extra_documentation_2_roadmap.html", null ],
+    [ "Roadmap", "roadmap.html", null ],
     [ "Classes", "annotated.html", [
       [ "Class List", "annotated.html", "annotated_dup" ],
-      [ "Class Index", "classes.html", null ],
       [ "Class Hierarchy", "hierarchy.html", "hierarchy" ],
       [ "Class Members", "functions.html", [
         [ "All", "functions.html", null ],
